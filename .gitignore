@@ -1,0 +1,14 @@
+# ── Internal / confidential — never commit to a public repo ──
+CLAUDE.md
+ARCHITECTURE.md
+
+# ── Local dev & build artifacts ──
+.claude/
+dist/
+*.zip
+care-haus_onepage.html
+
+# ── OS / tooling ──
+.DS_Store
+node_modules/
+*.log

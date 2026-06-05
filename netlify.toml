@@ -1,0 +1,6 @@
+# Netlify build: publish only the clean public site.
+# Internal docs are gitignored, but this guarantees the deploy
+# can never serve anything except index.html + brand images.
+[build]
+  command = "mkdir -p dist && cp index.html dist/ && cp care-haus_*.jpg dist/"
+  publish = "dist"

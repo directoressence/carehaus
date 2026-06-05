@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Care Haus — A Private Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #EAE5D3;
+    --cream-deep: #DDD7C2;
+    --ink: #1F1F1F;
+    --ink-soft: #3A3A36;
+    --sage: #95A487;
+    --sage-deep: #6F7E62;
+    --rule: #1F1F1F;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 64px; }
+
+  /* ─────────  Nav  ───────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    padding: 28px 64px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    background: rgba(234, 229, 211, 0.85);
+    backdrop-filter: blur(8px);
+  }
+  nav .mark { font-size: 14px; letter-spacing: 0.32em; font-weight: 400; color: var(--ink); }
+  nav ul { display: flex; gap: 44px; list-style: none; }
+  nav a {
+    font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--ink-soft); text-decoration: none;
+    transition: color 0.3s;
+  }
+  nav a:hover { color: var(--sage-deep); }
+
+  /* ─────────  Hero  ───────── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 120px 64px 80px;
+    position: relative;
+  }
+  .hero .wordmark { width: 680px; max-width: 92%; }
+  .hero .rule-top, .hero .rule-bottom { height: 1px; background: var(--ink); width: 100%; }
+  .hero .name { font-size: 64px; letter-spacing: 0.18em; font-weight: 300; padding-left: 0.18em; margin: 26px 0 18px; line-height: 1; white-space: nowrap; }
+  .hero .city { font-size: 11px; letter-spacing: 0.36em; color: var(--sage-deep); padding-left: 0.36em; margin-bottom: 26px; }
+  .hero .tagline {
+    margin-top: 80px; max-width: 540px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic; font-weight: 300; font-size: 22px;
+    color: var(--ink-soft); line-height: 1.5;
+  }
+  .hero .scroll-hint {
+    position: absolute; bottom: 40px;
+    font-size: 10px; letter-spacing: 0.4em; color: var(--ink-soft);
+    text-transform: uppercase;
+  }
+
+  /* ─────────  Sections  ───────── */
+  section { padding: 140px 0; }
+  .section-label {
+    font-size: 10px; letter-spacing: 0.5em; text-transform: uppercase;
+    color: var(--sage-deep); margin-bottom: 32px; font-weight: 400;
+  }
+  .editorial {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300; font-size: 32px; line-height: 1.45;
+    color: var(--ink); max-width: 760px;
+  }
+  .editorial em { font-style: italic; color: var(--sage-deep); }
+
+  /* ─────────  Practice grid  ───────── */
+  .practice-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+    margin-top: 80px; border-top: 1px solid var(--rule);
+  }
+  .practice-item {
+    padding: 56px 48px 56px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .practice-item:nth-child(odd) { padding-right: 48px; border-right: 1px solid var(--rule); }
+  .practice-item:nth-child(even) { padding-left: 48px; }
+  .practice-item .num {
+    font-size: 11px; letter-spacing: 0.4em; color: var(--sage-deep);
+    margin-bottom: 24px;
+  }
+  .practice-item h3 {
+    font-family: 'Jost', sans-serif; font-weight: 300;
+    font-size: 32px; letter-spacing: 0.04em;
+    margin-bottom: 18px; line-height: 1.2;
+  }
+  .practice-item p {
+    color: var(--ink-soft); font-size: 14px; line-height: 1.75;
+    max-width: 440px;
+  }
+  .practice-item .includes {
+    margin-top: 24px; font-size: 11px; letter-spacing: 0.24em;
+    text-transform: uppercase; color: var(--sage-deep);
+  }
+
+  /* ─────────  Visual section  ───────── */
+  .visual-pair {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px;
+    align-items: center;
+  }
+  .visual {
+    aspect-ratio: 4/5; width: 100%;
+    background: var(--cream-deep);
+    background-size: cover; background-position: center;
+    position: relative;
+  }
+  /* Photography — these load from Unsplash when the file is opened in a browser */
+  .vis-1 { background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80&auto=format'); }
+  .vis-2 { background-image: url('https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1200&q=80&auto=format'); }
+  .vis-3 { background-image: url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1200&q=80&auto=format'); }
+  .vis-4 { background-image: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=1200&q=80&auto=format'); }
+
+  /* Fallback texture if images fail */
+  .visual::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(135deg, var(--cream-deep) 0%, #C9C2A8 100%);
+    z-index: -1;
+  }
+
+  .visual-pair .copy h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300; font-size: 42px; line-height: 1.2;
+    margin-bottom: 28px;
+  }
+  .visual-pair .copy p {
+    color: var(--ink-soft); font-size: 15px; line-height: 1.8;
+    max-width: 420px;
+  }
+
+  /* ─────────  Manifesto  ───────── */
+  .manifesto {
+    text-align: center;
+    background: var(--cream-deep);
+    padding: 160px 64px;
+    margin: 0 -64px;
+  }
+  .manifesto .quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic; font-weight: 300;
+    font-size: 38px; line-height: 1.4;
+    max-width: 780px; margin: 40px auto 0;
+  }
+  .manifesto .attribution {
+    margin-top: 56px;
+    font-size: 11px; letter-spacing: 0.4em; color: var(--sage-deep);
+  }
+
+  /* ─────────  Tenets row  ───────── */
+  .tenets {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 48px; margin-top: 80px;
+  }
+  .tenet { border-top: 1px solid var(--rule); padding-top: 24px; }
+  .tenet .num { font-size: 11px; letter-spacing: 0.4em; color: var(--sage-deep); }
+  .tenet h4 {
+    margin-top: 16px; font-weight: 300; font-size: 18px;
+    letter-spacing: 0.06em; line-height: 1.4;
+  }
+  .tenet p {
+    margin-top: 12px; font-size: 13px; color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  /* ─────────  Inquiry  ───────── */
+  .inquiry { text-align: center; }
+  .inquiry h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300; font-size: 56px; line-height: 1.2;
+    margin-bottom: 28px;
+  }
+  .inquiry p {
+    max-width: 540px; margin: 0 auto 56px;
+    font-size: 15px; color: var(--ink-soft); line-height: 1.8;
+  }
+  .inquiry-form {
+    max-width: 480px; margin: 0 auto; text-align: left;
+  }
+  .inquiry-form .field { margin-bottom: 28px; }
+  .inquiry-form label {
+    display: block; font-size: 10px; letter-spacing: 0.4em;
+    text-transform: uppercase; color: var(--sage-deep);
+    margin-bottom: 10px;
+  }
+  .inquiry-form input, .inquiry-form textarea {
+    width: 100%; background: transparent;
+    border: none; border-bottom: 1px solid var(--ink);
+    padding: 8px 0; font-family: 'Jost', sans-serif;
+    font-size: 15px; color: var(--ink); outline: none;
+    font-weight: 300;
+  }
+  .inquiry-form textarea { resize: none; height: 80px; }
+  .btn-submit {
+    margin-top: 24px; padding: 16px 48px;
+    background: var(--ink); color: var(--cream);
+    border: none; cursor: pointer;
+    font-family: 'Jost', sans-serif; font-size: 11px;
+    letter-spacing: 0.36em; text-transform: uppercase;
+    transition: background 0.3s;
+  }
+  .btn-submit:hover { background: var(--sage-deep); }
+
+  /* ─────────  Footer  ───────── */
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 80px 64px 48px;
+    margin-top: 80px;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px; max-width: 1280px; margin: 0 auto;
+  }
+  footer .mark-block .name {
+    font-size: 22px; letter-spacing: 0.22em;
+    padding-left: 0.22em; font-weight: 300;
+  }
+  footer .mark-block .sub {
+    margin-top: 8px; font-size: 10px;
+    letter-spacing: 0.4em; color: var(--sage-deep);
+  }
+  footer h5 {
+    font-size: 10px; letter-spacing: 0.4em;
+    text-transform: uppercase; color: var(--sage-deep);
+    margin-bottom: 20px; font-weight: 400;
+  }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 10px; font-size: 13px; color: var(--ink-soft); }
+  footer .colophon {
+    margin-top: 64px; padding-top: 32px;
+    border-top: 1px solid rgba(31,31,31,0.15);
+    display: flex; justify-content: space-between;
+    font-size: 10px; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--ink-soft);
+  }
+
+  /* Mobile */
+  @media (max-width: 720px) {
+    .container, nav, .manifesto, footer { padding-left: 28px; padding-right: 28px; }
+    .manifesto { margin: 0 -28px; padding: 100px 28px; }
+    nav ul { display: none; }
+    .hero .name { font-size: 38px; }
+    .practice-grid { grid-template-columns: 1fr; }
+    .practice-item:nth-child(odd) { padding-right: 0; border-right: none; }
+    .practice-item:nth-child(even) { padding-left: 0; }
+    .visual-pair, .tenets, .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .editorial { font-size: 22px; }
+    .manifesto .quote { font-size: 26px; }
+    .inquiry h2 { font-size: 36px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="mark">CARE HAUS</div>
+  <ul>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#approach">Approach</a></li>
+    <li><a href="#referrals">Referrals</a></li>
+    <li><a href="#inquire">Inquire</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wordmark">
+    <div class="rule-top"></div>
+    <div class="name">CARE HAUS</div>
+    <div class="city">LOS ANGELES, CA</div>
+    <div class="rule-bottom"></div>
+  </div>
+  <p class="tagline">An entirely private practice. By appointment, by introduction, by design.</p>
+  <div class="scroll-hint">↓ &nbsp;&nbsp; Enter</div>
+</section>
+
+<!-- STATEMENT -->
+<section class="container" id="approach">
+  <div class="section-label">— The Practice</div>
+  <p class="editorial">
+    Care Haus is a discreet medical practice for an extended circle of clients
+    and their personal physicians. We do not advertise. We do not enroll publicly.
+    We respond to <em>considered introductions</em> on a private basis — and care for
+    those we accept with the attention typically reserved for one's closest counsel.
+  </p>
+</section>
+
+<!-- THE FOUR PRACTICES -->
+<section class="container" id="practice">
+  <div class="section-label">— Areas of Care</div>
+  <p class="editorial">
+    A small number of <em>quietly comprehensive</em> programs, designed to live
+    alongside the rest of your medical life — never above it.
+  </p>
+
+  <div class="practice-grid">
+    <div class="practice-item">
+      <div class="num">01 — INTIMATE WELLNESS</div>
+      <h3>Sexual & reproductive health, handled with discretion.</h3>
+      <p>Confidential consultations, in-house diagnostics, and care for the full
+      spectrum of intimate health concerns. Same-day results where possible. Nothing
+      ever discussed beyond these walls.</p>
+      <div class="includes">Diagnostics · Treatment · Reproductive Care</div>
+    </div>
+
+    <div class="practice-item">
+      <div class="num">02 — AESTHETIC REFINEMENT</div>
+      <h3>Refined, deliberate, unmistakably your own.</h3>
+      <p>Injectables, skin, and bespoke aesthetic protocols delivered by clinicians
+      who believe the best work goes unnoticed. We optimize for proportion, not
+      novelty.</p>
+      <div class="includes">Injectables · Skin · Architecture</div>
+    </div>
+
+    <div class="practice-item">
+      <div class="num">03 — CELLULAR LONGEVITY</div>
+      <h3>Peptide protocols and metabolic optimization.</h3>
+      <p>Compounded peptide therapies, hormone calibration, and longevity protocols
+      tailored to your bloodwork and your goals — written by our prescribers,
+      coordinated with yours.</p>
+      <div class="includes">Peptides · Hormones · Diagnostics</div>
+    </div>
+
+    <div class="practice-item">
+      <div class="num">04 — RESTORATIVE THERAPIES</div>
+      <h3>Quiet rooms. Intravenous therapy. Resolved fatigue.</h3>
+      <p>IV vitamin protocols, recovery sessions, and quiet hours for clients
+      between appointments, travel, or events. Designed to feel less like a clinic
+      and more like a return home.</p>
+      <div class="includes">IV · Recovery · Replenishment</div>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL PAIR — interior -->
+<section class="container">
+  <div class="visual-pair">
+    <div class="visual vis-1"></div>
+    <div class="copy">
+      <div class="section-label">— The Space</div>
+      <h2>A residence, not a waiting room.</h2>
+      <p>Our practice is housed in a private residence in the canyons. There is no
+      signage, no front desk, no lobby crowded with strangers. Each appointment is
+      the only one of its hour, and clients arrive and depart through their own
+      entrance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="section-label">— Our Standard</div>
+  <p class="quote">
+    "Privacy is not a feature of our practice. It is the precondition for it —
+    the reason our clients arrive, the reason they remain, and the reason they
+    introduce us to those they love."
+  </p>
+  <div class="attribution">— THE PARTNERS, CARE HAUS</div>
+</section>
+
+<!-- VISUAL PAIR — botanical -->
+<section class="container">
+  <div class="visual-pair">
+    <div class="copy">
+      <div class="section-label">— The Approach</div>
+      <h2>Coordinated with your physicians, never instead of them.</h2>
+      <p>Most of our clients arrive by referral from their own concierge physicians,
+      dermatologists, or specialists. We work alongside that relationship — sharing
+      records, coordinating protocols, and returning your care to your primary team
+      when it belongs there.</p>
+    </div>
+    <div class="visual vis-2"></div>
+  </div>
+</section>
+
+<!-- TENETS -->
+<section class="container">
+  <div class="section-label">— Tenets</div>
+  <p class="editorial">Four standards we hold without exception.</p>
+
+  <div class="tenets">
+    <div class="tenet">
+      <div class="num">I</div>
+      <h4>Discretion</h4>
+      <p>Records held privately. Conversations held quietly. No marketing imagery,
+      no client lists, no exceptions.</p>
+    </div>
+    <div class="tenet">
+      <div class="num">II</div>
+      <h4>Singular attention</h4>
+      <p>One client per appointment hour. No overlap, no waiting, no acquaintances
+      in the lobby.</p>
+    </div>
+    <div class="tenet">
+      <div class="num">III</div>
+      <h4>Clinical rigor</h4>
+      <p>Board-certified practitioners. Verified compounding partners. Evidence
+      before aesthetics, always.</p>
+    </div>
+    <div class="tenet">
+      <div class="num">IV</div>
+      <h4>Continuity</h4>
+      <p>The same clinician through every visit. Your protocol remembered before
+      you walk in.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INQUIRE -->
+<section class="container" id="inquire">
+  <div class="inquiry">
+    <div class="section-label">— Inquire</div>
+    <h2>Introduce yourself.</h2>
+    <p>New clients are accepted by introduction or referral. We respond to every
+    inquiry personally — typically within two business days, always confidentially.</p>
+
+    <form class="inquiry-form" onsubmit="event.preventDefault();">
+      <div class="field">
+        <label>Your name</label>
+        <input type="text" />
+      </div>
+      <div class="field">
+        <label>Discreet email</label>
+        <input type="email" />
+      </div>
+      <div class="field">
+        <label>Referring physician or introduction</label>
+        <input type="text" placeholder="Optional" />
+      </div>
+      <div class="field">
+        <label>A few words on what you're seeking</label>
+        <textarea></textarea>
+      </div>
+      <button class="btn-submit">Send confidentially</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="mark-block">
+      <div class="name">CARE HAUS</div>
+      <div class="sub">LOS ANGELES, CA</div>
+    </div>
+    <div>
+      <h5>Practice</h5>
+      <ul>
+        <li>Intimate Wellness</li>
+        <li>Aesthetic Refinement</li>
+        <li>Cellular Longevity</li>
+        <li>Restorative Therapies</li>
+      </ul>
+    </div>
+    <div>
+      <h5>The House</h5>
+      <ul>
+        <li>Approach</li>
+        <li>Tenets</li>
+        <li>Referrals</li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li>By appointment</li>
+        <li>concierge@carehaus.co</li>
+        <li>+1 (310) — — — —</li>
+      </ul>
+    </div>
+  </div>
+  <div class="colophon">
+    <span>© 2026 Care Haus — Los Angeles</span>
+    <span>Private Practice · By Introduction</span>
+  </div>
+</footer>
+
+</body>
+</html>
