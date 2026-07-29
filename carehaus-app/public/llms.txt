@@ -1,0 +1,32 @@
+# Care Haus
+
+> Discreet, affordable online and in-person treatment for women's and sexual health. Every request is reviewed by a licensed provider. No insurance needed — cash-pay with prices shown up front.
+
+## What we treat (with prices)
+- Bacterial vaginosis (BV) — $39
+- Yeast infection — $39
+- Urinary tract infection (UTI) — $39
+- STD / STI testing & treatment — $59
+- Herpes (oral & genital) — $45
+- Birth control — $15/month
+- Emergency contraception — $45
+- Medication abortion — $249
+- PCOS — $49/month
+- Hair loss & growth — $25/month
+- Anti-nausea — $35
+- Hemorrhoids — $35
+
+## How it works
+1. Choose a treatment — virtual (telehealth video) or in person at the clinic.
+2. A licensed provider reviews your request, usually the same day.
+3. Treatment ships free in discreet packaging, or you're seen in clinic.
+
+## Key facts
+- No insurance required. Cash-pay, transparent pricing.
+- Both virtual and in-person care.
+- Care from highly qualified, board-certified in-house doctors.
+- Free, discreet shipping. HIPAA-secure.
+
+## Links
+- Book an appointment: https://carehaus-live-25346.netlify.app/book
+- Log in / create account: https://carehaus-live-25346.netlify.app/login
