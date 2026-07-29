@@ -1,0 +1,44 @@
+Staff sign-in
+
+Sign in with your Care Haus account. Your role determines what you can see and do.
+
+Work email
+Password
+Sign in
+
+Production: per-user SSO + MFA (Keycloak). Every sign-in and action is recorded in the audit log against your name.
+
+← Back to site
+EVALUATION SHORTCUTS
+
+For demo only. In production there is no account list — an admin provisions each login and staff sign in with their own MFA credentials.
+
+Dr. A. Okafor
+Clinician
+Physician · Clinical · a.okafor@carehaus.co
+Dr. M. Reyes
+Clinician
+Physician · Clinical · m.reyes@carehaus.co
+Dr. S. Patel
+Clinician
+Physician · Clinical · s.patel@carehaus.co
+J. Lin, RN
+Practitioner / Nurse
+Registered nurse · Clinical · j.lin@carehaus.co
+Maria Santos
+Front desk
+Front-desk coordinator · Front office · m.santos@carehaus.co
+R. Daniels, PharmD
+Pharmacy & inventory
+Pharmacist · Pharmacy · r.daniels@carehaus.co
+D. Cole
+Finance
+Billing & AR lead · Finance · d.cole@carehaus.co
+T. Morales
+Marketing
+Growth lead · Marketing · t.morales@carehaus.co
+Practice Admin
+Practice admin
+Practice administrator · Operations · admin@carehaus.co
+
+All demo passwords: demo

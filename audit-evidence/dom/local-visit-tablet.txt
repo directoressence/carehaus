@@ -1,0 +1,20 @@
+Smart telehealth · simulated
+Exit →
+P
+Device check
+
+We'll ask your browser for camera & microphone access. Nothing is recorded.
+
+Enable camera & microphone
+SRTP/DTLS · zero-retention scribe · proprietary SFU (sim)
+Encounter · Patient
+LIVE TRANSCRIPT
+Clinical note (SOAP)
+Subjective
+Objective
+Assessment
+Plan
+
+Camera & mic use the browser's native WebRTC (no third-party SDK). In production the media routes through Care Haus's own Pion/Go SFU; audio is split in real time — one copy to the clinician, one to a transient in-memory AI scribe (→ Claude, server-side under a BAA). Raw audio is never written to disk; only the signed note persists.
+
+Connect with our team

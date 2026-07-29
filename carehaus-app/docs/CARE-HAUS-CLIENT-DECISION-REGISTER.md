@@ -1,0 +1,27 @@
+# Care Haus Client Decision Register
+
+All decisions remain **open**. “Before build” deadlines refer to the associated
+production integration, not the browser-local demonstration.
+
+| # | Decision / why it matters | Options | Recommended option | Product and technical impact | Review | Deadline | Temporary demo assumption |
+|---:|---|---|---|---|---|---|---|
+| 1 | Payment processor; determines checkout, reconciliation and support | Cerbo-supported processor; National Merchant; other approved processor | Select the option that produces reliable Cerbo reconciliation and supports authorization/capture | Payment adapter, webhook, ledger, support UI | Owner, finance, legal, security | Before payment build | No processor; no charge |
+| 2 | Cerbo or National Merchant owns payment orchestration | Cerbo-led; merchant-led with Cerbo sync | Cerbo-led if vendor capability is adequate | System of record for payment status and refunds | Owner, finance, vendor | Before payment build | Browser-local status only |
+| 3 | Payment before or after clinician review | Capture before; authorize then capture; charge after | Authorize then capture after approval, if supported | Suitability, refund, abandonment and ledger states | Clinical, legal, finance | Before checkout | No card collected |
+| 4 | Services requiring synchronous appointments | Per-service approved matrix | Clinician-approved matrix | Catalogue routing and calendar tasks | Clinical, operations | Before service launch | Current catalogue defaults to scheduled |
+| 5 | Services allowing asynchronous review | Per-service approved matrix | Approve narrowly by protocol and jurisdiction | Provider queue, SLA and intake sufficiency | Clinical, legal, operations | Before async launch | Architecture only |
+| 6 | Services allowing optional appointments | None; optional by service | Configure per service | Patient choice and provider capacity | Clinical, operations | Before async launch | No optional claim |
+| 7 | Service-intake timing | Before checkout; after booking; deadline; reminder; clinician-requested | Configure per service and pathway | Intake-task state and reminders | Clinical, product, operations | Before intake launch | After booking unless catalogue says otherwise |
+| 8 | Cancellation policy | No fee; timed fee; service/location variants | Simple central policy with explicit exceptions | Patient wording, payment and staff waiver UI | Owner, legal, finance, operations | Before payment | Provisional, non-binding; no fee |
+| 9 | No-show policy | No fee; fixed fee; service/location variants | Approve with accessibility and hardship exceptions | Payment authorization and staff workflow | Owner, legal, finance | Before payment | No fee |
+| 10 | Processing-fee handling | Absorb; disclose/include; pass through where lawful | Absorb unless counsel and processor approve otherwise | Displayed total, refund calculation | Legal, finance | Before payment | No fee |
+| 11 | Lab-order automation | Manual clinician order; assisted draft; automatic rule | Clinician-authored/approved order | Cerbo task and lab adapter | Clinical, legal, lab vendor | Before lab integration | Typed states only |
+| 12 | Clinician approval before home-kit fulfilment | Always; service-specific; automatic | Always until approved protocols say otherwise | Fulfilment gate and refund state | Clinical, legal, lab vendor | Before lab integration | Approval pending; no fulfilment |
+| 13 | Unified Care Haus/Cerbo authentication | Care Haus-owned; Cerbo-owned; federated | Care Haus-owned orchestration linked to Cerbo if vendor supports secure matching | Identity provider, linking, recovery | Owner, security, privacy, vendor | Before production identity | Local demo account |
+| 14 | Patient portal owner | Cerbo; Care Haus projection; separate portals | One Care Haus access experience with Cerbo as clinical record owner | Navigation, data projection and support | Owner, vendor, clinical | Before portal launch | One browser-local demo portal |
+| 15 | Canonical video solution | Cerbo vendor; BAA-covered embedded service; approved link-out | One BAA-covered option aligned with Cerbo | Device check, encounter launch, status callbacks | Owner, security, clinical | Before real visits | Device/encounter simulation only |
+| 16 | SMS-permitted messages | Generic notifications only; broader content | Generic notifications only | Template classification and consent | Privacy, legal, operations | Before SMS | Nothing sent |
+| 17 | Secure-portal-only messages | Clinical content; results; care plans; documents | All sensitive content | Portal notification and access control | Privacy, clinical, legal | Before communications | Browser-local display only |
+| 18 | Approved response-time claims | No claim; staffed SLA; service-specific SLA | Publish only measured, operationally supported SLA | Copy, timers, escalation | Operations, clinical, legal | Before public claim | No response-time claim |
+| 19 | Services available by location/jurisdiction | Approved location-service matrix | Maintain versioned operational matrix | Catalogue availability, scheduling and consent | Owner, clinical, operations, legal | Before in-person launch | Los Angeles label is provisional |
+| 20 | Approved clinical and marketing claims | Approve/reject each claims-register entry | Evidence-backed approval workflow | Metadata, landing pages and ads | Owner, clinical, legal | Before launch/ads | Pending claims removed or qualified |

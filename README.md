@@ -1,34 +1,54 @@
 # Care Haus
 
-> A private medical practice. By appointment, by introduction, by design.
+Care Haus is a working product demonstration for a connected, direct-pay healthcare experience:
 
-This repository contains the Care Haus brand site and (forthcoming) patient/staff platform.
+- an editorial public website;
+- a responsive patient portal;
+- role-aware staff operations;
+- a shared browser-local, medical-data-shaped workflow engine.
 
-## Status
+The canonical application is [`carehaus-app`](carehaus-app). Root-level static HTML files and image explorations are preserved historical prototypes; they are not the deployment source.
 
-- Marketing site: static HTML, deployed via Netlify on push to `main`
-- Patient portal: not yet built
-- Back-of-house: not yet built
+## Safety
 
-## For Claude Code
+This repository is a demonstration. It is not a certified medical system, is not approved for real patient care, and must not receive real patient or health information. Authentication, records, messages, payments, prescribing, referrals, AI, and audit behavior are simulated in the browser.
 
-The full project brief, brand system, tech stack, compliance constraints, and phased build plan are in `CLAUDE.md`. Read that first.
+Do not connect real healthcare services or place secret credentials in `NEXT_PUBLIC_*` variables.
 
-## Local
+## Local setup
 
-Currently a single `index.html`. Open it in any browser.
-
-After Phase 0 migration to Next.js:
+Requirements: Node 24 and npm.
 
 ```bash
-npm install
+cd carehaus-app
+npm ci
 npm run dev
 ```
 
-## Deploy
+Open `http://127.0.0.1:3000`.
 
-Pushes to `main` auto-deploy to Netlify. Branches preview-deploy.
+Quality checks:
 
-## License
+```bash
+npm run build
+npm run typecheck
+npm run lint
+npm test
+```
 
-Proprietary. All rights reserved.
+## Branch and deployment workflow
+
+- GitHub `directoressence/carehaus` is the intended source of truth.
+- Production branch: `main`.
+- Implementation branches use Netlify Deploy Previews.
+- Netlify build base: `carehaus-app`.
+- Build command: `npm run build`.
+- Publish directory: `carehaus-app/out`.
+- No custom production domain is attached.
+- Production promotion requires explicit owner approval after preview inspection.
+
+See:
+
+- [`carehaus-app/docs/CARE-HAUS-DEPLOYMENT.md`](carehaus-app/docs/CARE-HAUS-DEPLOYMENT.md)
+- [`carehaus-app/docs/CARE-HAUS-DEMO-SAFETY.md`](carehaus-app/docs/CARE-HAUS-DEMO-SAFETY.md)
+- [`carehaus-app/docs/CARE-HAUS-PRODUCTION-BOUNDARIES.md`](carehaus-app/docs/CARE-HAUS-PRODUCTION-BOUNDARIES.md)
