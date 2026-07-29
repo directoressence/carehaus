@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-07-29T19:41:34.118Z",
+  "sourceLogoPath": "/Users/directoressence/Downloads/care-haus-site/Logo final 1.png",
+  "productionDerivativePath": "/Users/directoressence/Downloads/care-haus-site/carehaus-app/public/brand/care-haus-logo-primary.png",
+  "expectedRenderedSrc": "/brand/care-haus-logo-primary.png",
+  "selector": "[data-care-haus-logo='approved'] img",
+  "routesChecked": [
+    {
+      "name": "staff-clinician",
+      "route": "/staff",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Clinician\nDr. A. Okafor\nPhysician · Clinical\nDA\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nClinician workspace\n\nCharts, notes, prescribing workflow, and telehealth.\n\n↻ Refresh\nActive patients\n1\nConfirmed\n1\nPending\n0\nPrescriptions\n0\nOverview\nPatient charts\nSchedule\nPharmacy\nTop treatments\nVirtual vs in-person\nThis week's schedule\nTuesday, Aug 4\n2:00 PM\nUrina",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354092600}]",
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "routeCount": 1,
+    "legacyLogoMatchesFound": 0,
+    "routesWithoutLogo": [],
+    "brokenLogoCount": 0,
+    "unexpectedConsoleOrNetworkErrors": 0,
+    "overflowRoutes": [],
+    "result": "pass"
+  }
+}

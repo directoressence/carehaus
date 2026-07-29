@@ -1,6 +1,12 @@
 import fs from "node:fs/promises";
 
-const base = "http://localhost:3000";
+const base = process.env.CARE_HAUS_BASE_URL || "http://localhost:3000";
+const isPreview = base.startsWith("https://");
+const requestedCase = process.env.CARE_HAUS_CASE;
+const evidenceName = isPreview
+  ? `audit-evidence/logo-integration-preview-verification${requestedCase ? `-${requestedCase}` : ""}.json`
+  : "audit-evidence/logo-integration-verification.json";
+const screenshotPrefix = isPreview ? "preview-final-logo" : "logo";
 const approvedPath = "/brand/care-haus-logo-primary.png";
 const targets = await (await fetch("http://127.0.0.1:9222/json")).json();
 const target = targets.find((item) => item.type === "page");
@@ -68,7 +74,7 @@ const cases = [
 ];
 
 const report = [];
-for (const [name, path, width, height, seed = "", openMenu = false, scrollBottom = false] of cases) {
+for (const [name, path, width, height, seed = "", openMenu = false, scrollBottom = false] of cases.filter(([name]) => !requestedCase || name === requestedCase)) {
   events.length = 0;
   await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: width < 600 });
   if (seed) {
@@ -132,7 +138,7 @@ for (const [name, path, width, height, seed = "", openMenu = false, scrollBottom
     returnByValue: true,
   });
   const screenshot = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });
-  await fs.writeFile(`audit-evidence/screenshots/logo-${name}.png`, Buffer.from(screenshot.data, "base64"));
+  await fs.writeFile(`audit-evidence/screenshots/${screenshotPrefix}-${name}.png`, Buffer.from(screenshot.data, "base64"));
   const errors = events.filter((event) =>
     event.method === "Runtime.exceptionThrown" ||
     (event.method === "Runtime.consoleAPICalled" && event.params.type === "error") ||
@@ -172,5 +178,5 @@ const evidence = {
     result: legacyMatches.length === 0 && missingLogos.length === 0 && brokenLogos.length === 0 && unexpectedErrors.length === 0 && overflow.length === 0 ? "pass" : "fail",
   },
 };
-await fs.writeFile("audit-evidence/logo-integration-verification.json", JSON.stringify(evidence, null, 2));
+await fs.writeFile(evidenceName, JSON.stringify(evidence, null, 2));
 ws.close();

@@ -1,0 +1,1039 @@
+{
+  "generatedAt": "2026-07-29T19:40:57.712Z",
+  "sourceLogoPath": "/Users/directoressence/Downloads/care-haus-site/Logo final 1.png",
+  "productionDerivativePath": "/Users/directoressence/Downloads/care-haus-site/carehaus-app/public/brand/care-haus-logo-primary.png",
+  "expectedRenderedSrc": "/brand/care-haus-logo-primary.png",
+  "selector": "[data-care-haus-logo='approved'] img",
+  "routesChecked": [
+    {
+      "name": "home-desktop",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nVirtual & in person · Direct-pay model\nCare for what\nactually matters.\n\nA private, direct-pay care experience designed to connect treatment discovery, clinician-led visits, and ongoing care in one calm place.\n\nPlan a visit\nSee what we treat\nNot sure where to start? Take our 60-second assessment\n→\n✓ Clear pricing\n✓ Virtual and in-person pathways\n✓ Clinician-led decisions\nDirect-pay pricing\nDirect-pay model\nVirtual & in person\nOne ",
+      "session": null,
+      "users": null,
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "home-mobile",
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Book a visit\n☰\nVirtual & in person · Direct-pay model\nCare for what\nactually matters.\n\nA private, direct-pay care experience designed to connect treatment discovery, clinician-led visits, and ongoing care in one calm place.\n\nPlan a visit\nSee what we treat\nNot sure where to start? Take our 60-second assessment\n→\n✓ Clear pricing\n✓ Virtual and in-person pathways\n✓ Clinician-led decisions\nDirect-pay pricing\nDirect-pay model\nVirtual & in person\nOne connected portal\nWhy Care Haus\nCare that respects yo",
+      "session": null,
+      "users": null,
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "mobile-menu",
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Book a visit\n☰\nTreatments\nPricing\nHow it works\nFor physicians\nPatient portal\nVirtual & in person · Direct-pay model\nCare for what\nactually matters.\n\nA private, direct-pay care experience designed to connect treatment discovery, clinician-led visits, and ongoing care in one calm place.\n\nPlan a visit\nSee what we treat\nNot sure where to start? Take our 60-second assessment\n→\n✓ Clear pricing\n✓ Virtual and in-person pathways\n✓ Clinician-led decisions\nDirect-pay pricing\nDirect-pay model\nVirtual & in p",
+      "session": null,
+      "users": null,
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "public-footer",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nVirtual & in person · Direct-pay model\nCare for what\nactually matters.\n\nA private, direct-pay care experience designed to connect treatment discovery, clinician-led visits, and ongoing care in one calm place.\n\nPlan a visit\nSee what we treat\nNot sure where to start? Take our 60-second assessment\n→\n✓ Clear pricing\n✓ Virtual and in-person pathways\n✓ Clinician-led decisions\nDirect-pay pricing\nDirect-pay model\nVirtual & in person\nOne ",
+      "session": null,
+      "users": null,
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "care",
+      "route": "/care",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/care",
+      "title": "Treatments & Pricing | Care Haus",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nTreatments & pricing\nWhat we treat\n\nExplore intended cash-pay pathways for virtual and in-person care. Prices, availability, and clinical-review requirements remain subject to final approval.\n\nVaginal & urinary\nBacterial vaginosis\n$39\n\nExplore a private care pathway for vaginal symptoms.\n\nVirtual\nIn-person\nStart →\nYeast infection\n$39\n\nExplore care options for itching or irritation.\n\nVirtual\nIn-person\nStart →\nUrinary tract infecti",
+      "session": null,
+      "users": null,
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "care-large-mobile",
+      "route": "/care",
+      "viewport": {
+        "width": 430,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/care",
+      "title": "Treatments & Pricing | Care Haus",
+      "bodyText": "Book a visit\n☰\nTreatments & pricing\nWhat we treat\n\nExplore intended cash-pay pathways for virtual and in-person care. Prices, availability, and clinical-review requirements remain subject to final approval.\n\nVaginal & urinary\nBacterial vaginosis\n$39\n\nExplore a private care pathway for vaginal symptoms.\n\nVirtual\nIn-person\nStart →\nYeast infection\n$39\n\nExplore care options for itching or irritation.\n\nVirtual\nIn-person\nStart →\nUrinary tract infection\n$39\n\nExplore care for urinary burning or urgency.",
+      "session": null,
+      "users": null,
+      "width": 430,
+      "clientWidth": 430,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "assessment",
+      "route": "/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/start",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Book a visit\n☰\nDEMO\nCare Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.\nQuestion 1 of 1\nFind your care\nWhat would you like help with?\n\nThis guides service navigation and does not diagnose.\n\nVaginal or urinary symptoms\n→\nSexual-health testing or care\n→\nContraception or pregnancy options\n→\nHormonal, cycle, or hair concerns\n→\nSomething else or I am not sure\n→\n\nThis tool supports service navigation only. It does not di",
+      "session": null,
+      "users": null,
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "pathway",
+      "route": "/pathway?service=uti",
+      "viewport": {
+        "width": 834,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/pathway?service=uti",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nDEMO\nCare Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.\nStep 1 of 3\nScheduled telehealth\nUrinary tract infection\n\nExplore care for urinary burning or urgency.\n\n$39\nPricing requires owner verification\nClinical review\nRequired before any fulfilment\nIntake timing\nafter booking\nAppointment\nRequired\nExternal systems\nNo payment, EMR, laboratory, or commu",
+      "session": null,
+      "users": null,
+      "width": 834,
+      "clientWidth": 834,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "booking",
+      "route": "/book?service=uti",
+      "viewport": {
+        "width": 834,
+        "height": 1050
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/book?service=uti",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nPlan a visit\nBook your visit\n\nExplore the visit flow using fictional details. No appointment will be transmitted.\n\nDEMO\nSimulated booking. No appointment is scheduled or sent to a clinic. Use fictional details only.\n1 · Choose a treatment\n\nThe catalogue defines whether a future request needs an appointment or clinician review.\n\nVAGINAL & URINARY\nBacterial vaginosis\n$39\nYeast infection\n$39\nUrinary tract infection\n$39\nSEXUAL HEALTH",
+      "session": null,
+      "users": null,
+      "width": 834,
+      "clientWidth": 834,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "referral",
+      "route": "/refer",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/refer",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nFor referring physicians\nRefer a patient to Care Haus\n\nA private, by-introduction practice. Submit a referral below and our care team reviews it directly — you'll be able to track its status here at any time.\n\nNew referral\nYour name *\nClinic / practice\nYour email *\nPatient name *\nPatient contact\nReason for referral\nUrgency\nRoutine\nSoon\nUrgent\nSubmit referral\n\nDemo intake — no real patient data should be entered. A certified, BAA-",
+      "session": null,
+      "users": null,
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "patient-login",
+      "route": "/login",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/login",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Welcome back\n\nLog in to manage your care.\n\nDEMO\nDemo access only. Accounts and sessions exist only in this browser. Do not use a real password or enter real patient information.\nLog in\nCreate account\nEmail\nPassword\nLog in\n\nDemo credentials stay in this browser and are not a production account.",
+      "session": null,
+      "users": null,
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 0,
+          "displayedHeight": 0,
+          "fallbackVisible": false,
+          "visible": false
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "patient-desktop",
+      "route": "/account",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/account",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Treatments\nPricing\nHow it works\nFor physicians\nPortal\nBook a visit\nDEMO\nCare Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.\nYour portal\nHi, Riley\n\nriley.logo@demo.care\n\nBook a visit\nLog out\nOverview\nAppointments\nNext steps\nPrescriptions\nInvoices (1)\nMessages\nAsk Care Haus\nDocuments\nProfile\nYour provider is ready\nUrinary tract infection · 2:00 PM\nJoin room\nUpcoming visits\n1\nActive prescriptions\n0\nDemo balance\n$39\nQu",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354035947}]",
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 128,
+          "displayedHeight": 32,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "patient-mobile",
+      "route": "/account?tab=follow-up",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/account?tab=follow-up",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Book a visit\n☰\nDEMO\nCare Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.\nYour portal\nHi, Riley\n\nriley.logo@demo.care\n\nBook a visit\nLog out\nPortal section\nOverview\nAppointments\nNext steps\nPrescriptions\nInvoices · balance due\nMessages\nAsk Care Haus\nDocuments\nProfile\nOverview\nAppointments\nNext steps\nPrescriptions\nInvoices (1)\nMessages\nAsk Care Haus\nDocuments\nProfile\nPost-visit view\nYour next steps\n\nOne place for what i",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354037731}]",
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-login",
+      "route": "/staff",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Staff sign-in\n\nSign in with your Care Haus account. Your role determines what you can see and do.\n\nWork email\nPassword\nSign in\n\nProduction: per-user SSO + MFA (Keycloak). Every sign-in and action is recorded in the audit log against your name.\n\n← Back to site\nEVALUATION SHORTCUTS\n\nFor demo only. In production there is no account list — an admin provisions each login and staff sign in with their own MFA credentials.\n\nDr. A. Okafor\nClinician\nPhysician · Clinical · a.okafor@carehaus.co\nDr. M. Reyes",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354037731}]",
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 144,
+          "displayedHeight": 36,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-clinician",
+      "route": "/staff",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app",
+      "bodyText": "6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app\n\nWe are verifying your connection.\nThis will only take a few seconds..\n\nSecurity by Netlify\n\nChallenge ID: 01KYQP9DG7P85SPEKVC9QRJMWT",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354040609}]",
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [],
+      "legacy": [],
+      "approvedAssetRequests": [],
+      "errors": [
+        {
+          "method": "Log.entryAdded",
+          "params": {
+            "entry": {
+              "source": "network",
+              "level": "error",
+              "text": "Failed to load resource: the server responded with a status of 403 ()",
+              "timestamp": 1785354040644.893,
+              "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+              "networkRequestId": "E8F48FA500D2F3060ADF030D57D2945F"
+            }
+          }
+        },
+        {
+          "method": "Log.entryAdded",
+          "params": {
+            "entry": {
+              "source": "network",
+              "level": "error",
+              "text": "Failed to load resource: the server responded with a status of 403 ()",
+              "timestamp": 1785354040824.562,
+              "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+              "networkRequestId": "5F99CEF4118C582B8D491728067BF488"
+            }
+          }
+        },
+        {
+          "method": "Log.entryAdded",
+          "params": {
+            "entry": {
+              "source": "network",
+              "level": "error",
+              "text": "Failed to load resource: the server responded with a status of 404 ()",
+              "timestamp": 1785354040928.978,
+              "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/favicon.ico",
+              "networkRequestId": "50107.2419"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "staff-frontdesk",
+      "route": "/staff",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Front desk\nMaria Santos\nFront-desk coordinator · Front office\nMS\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nFront desk workspace\n\nPatient access, scheduling, pipeline, and referrals—not clinical notes.\n\n↻ Refresh\nTotal bookings\n1\nPending\n0\nConfirmed\n1\nReferrals\n0\nOverview\nFront desk\nSchedule\nPatient pipeline\nReferrals\nTop treatments\nVirtual vs in-person\nThi",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354042426}]",
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-frontdesk-mobile",
+      "route": "/staff",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Front desk\nMS\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nFront desk workspace\n\nPatient access, scheduling, pipeline, and referrals—not clinical notes.\n\n↻ Refresh\nTotal bookings\n1\nPending\n0\nConfirmed\n1\nReferrals\n0\nOverview\nFront desk\nSchedule\nPatient pipeline\nReferrals\nTop treatments\nVirtual vs in-person\nThis week's schedule\nTuesday, Aug 4\n2:00 PM\nUrinary tr",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354044197}]",
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 96,
+          "displayedHeight": 24,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-nurse",
+      "route": "/staff",
+      "viewport": {
+        "width": 834,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Practitioner / Nurse\nJ. Lin, RN\nRegistered nurse · Clinical\nJL\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nPractitioner / Nurse workspace\n\nIntake, vitals, procedures, and visit support.\n\n↻ Refresh\nActive patients\n1\nConfirmed\n1\nPending\n0\nPrescriptions\n0\nOverview\nPatient charts\nSchedule\nTop treatments\nVirtual vs in-person\nThis week's schedule\nTuesday, Aug 4\n2:",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354045977}]",
+      "width": 834,
+      "clientWidth": 834,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-pharmacy",
+      "route": "/staff",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Pharmacy & inventory\nR. Daniels, PharmD\nPharmacist · Pharmacy\nRD\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nPharmacy & inventory workspace\n\nDispensing workflow, batches, and cold-chain tracking with minimum necessary identity.\n\n↻ Refresh\nPending Rx\n0\nDispensed\n0\nLow stock\n4\nSKUs tracked\n6\nOverview\nPharmacy\nInventory4 low\nTop treatments\nVirtual vs in-person\n",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354047760}]",
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-finance",
+      "route": "/staff",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Finance\nD. Cole\nBilling & AR lead · Finance\nDC\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nFinance workspace\n\nBilling, invoices, and accounts receivable without clinical detail.\n\n↻ Refresh\nCollected\n$0\nOutstanding (AR)\n$39\nInvoices\n1\nPaid\n0\nOverview\nFinance\nTop treatments\nVirtual vs in-person\nThis week's schedule\nTuesday, Aug 4\n2:00 PM\nUrinary tract infectio",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354049530}]",
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-marketing",
+      "route": "/staff",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Marketing\nT. Morales\nGrowth lead · Marketing\nTM\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nMarketing workspace\n\nAggregate acquisition analytics only—never symptoms, intake, or patient records.\n\n↻ Refresh\nMonthly visitors\n4200\nNew inquiries\n38\nConversion\n0%\nTop channel\nReferral\nOverview\nMarketing\nTop treatments\nVirtual vs in-person\nThis week's schedule\nTuesd",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354051365}]",
+      "width": 1280,
+      "clientWidth": 1280,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "staff-admin",
+      "route": "/staff",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/staff",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Practice admin\nPractice Admin\nPractice administrator · Operations\nPA\nSign out\nDEMO\nDemonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.\nPractice admin workspace\n\nOperations, staffing, access, finance, inventory, and compliance.\n\n↻ Refresh\nTotal bookings\n1\nRevenue\n$39\nActive patients\n1\nStaff accounts\n9\nOverview\nOperations\nFront desk\nPatient pipeline\nReferrals\nFinance\nMarketing\nInve",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354053144}]",
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "telehealth",
+      "route": "/telehealth?name=Riley",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/telehealth?name=Riley",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Smart telehealth · simulated\nExit →\nR\nDevice check\n\nWe'll ask your browser for camera & microphone access. Nothing is recorded.\n\nEnable camera & microphone\nSRTP/DTLS · zero-retention scribe · proprietary SFU (sim)\nEncounter · Riley\nLIVE TRANSCRIPT\nClinical note (SOAP)\nSubjective\nObjective\nAssessment\nPlan\n\nThe device check uses the browser's media API. This demonstration does not connect another participant, transmit or record media, call an AI service, or create a clinical record. A production v",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354053144}]",
+      "width": 1440,
+      "clientWidth": 1440,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 100.3,
+          "displayedHeight": 25.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "legacy-visit",
+      "route": "/visit",
+      "viewport": {
+        "width": 834,
+        "height": 800
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/telehealth",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Smart telehealth · simulated\nExit →\nP\nDevice check\n\nWe'll ask your browser for camera & microphone access. Nothing is recorded.\n\nEnable camera & microphone\nSRTP/DTLS · zero-retention scribe · proprietary SFU (sim)\nEncounter · Patient\nLIVE TRANSCRIPT\nClinical note (SOAP)\nSubjective\nObjective\nAssessment\nPlan\n\nThe device check uses the browser's media API. This demonstration does not connect another participant, transmit or record media, call an AI service, or create a clinical record. A production",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354053144}]",
+      "width": 834,
+      "clientWidth": 834,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 100.3,
+          "displayedHeight": 25.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    },
+    {
+      "name": "not-found",
+      "route": "/missing-care-haus-route",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "url": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/missing-care-haus-route",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "bodyText": "Book a visit\n☰\n404\nThis page is not part of the current Care Haus demo.\n\nThe link may be outdated, or the route may belong to a future integration.\n\nReturn home\n\nA calm, connected demonstration of how virtual and in-person care could be discovered and managed.\n\nTreatments\nVaginal & urinary\nSexual health\nHormonal & skin\nAll treatments & pricing\nCompany\nFind your care\nHow it works\nPricing\nMy portal\nRefer a patient\nGet in touch\nhello@carehaus.co\nHours pending operational approval\nLog in\nPrivacy Pra",
+      "session": "{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\"}",
+      "users": "[{\"id\":\"logo-patient\",\"name\":\"Riley Quinn\",\"email\":\"riley.logo@demo.care\",\"pass\":\"audit\",\"phone\":\"(310) 555-0123\",\"created\":1785354053144}]",
+      "width": 390,
+      "clientWidth": 390,
+      "logos": [
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 112,
+          "displayedHeight": 28,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 160,
+          "displayedHeight": 40,
+          "fallbackVisible": false,
+          "visible": true
+        },
+        {
+          "component": "approved",
+          "sourceAsset": "Logo final 1.png",
+          "src": "/brand/care-haus-logo-primary.png",
+          "resolvedSrc": "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+          "naturalWidth": 1280,
+          "naturalHeight": 320,
+          "displayedWidth": 116.3,
+          "displayedHeight": 29.1,
+          "fallbackVisible": false,
+          "visible": true
+        }
+      ],
+      "legacy": [],
+      "approvedAssetRequests": [
+        "https://6a6a56f7a20192371df00f28--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png"
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "routeCount": 25,
+    "legacyLogoMatchesFound": 0,
+    "routesWithoutLogo": [
+      "staff-clinician"
+    ],
+    "brokenLogoCount": 0,
+    "unexpectedConsoleOrNetworkErrors": 3,
+    "overflowRoutes": [],
+    "result": "fail"
+  }
+}
