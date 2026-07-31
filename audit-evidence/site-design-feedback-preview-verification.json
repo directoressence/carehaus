@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-07-31T00:20:39.218Z",
-  "baseUrl": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app",
+  "generatedAt": "2026-07-31T00:45:57.746Z",
+  "baseUrl": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app",
   "sourceDocument": "/Users/directoressence/Downloads/Site design.pdf",
   "heroImage": {
     "sourcePage": "https://www.pexels.com/photo/a-woman-talking-to-her-doctor-4266930/",
@@ -14,6 +14,114 @@
       "requirement": "Approved Care Haus logo remains visible",
       "route": "/",
       "selectorOrComponent": "Logo",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "enlarged-header-logo",
+      "requirement": "Enlarged top-left homepage logo",
+      "route": "/",
+      "selectorOrComponent": "Logo[size=\"header\"]",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "centered-hero-logo",
+      "requirement": "Centered approved logo in the homepage hero",
+      "route": "/",
+      "selectorOrComponent": "Logo[size=\"hero\"]",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "responsive-logo-sizing",
+      "requirement": "Responsive header and hero logo sizing",
+      "route": "/",
+      "selectorOrComponent": ".brand-logo-size-header / .brand-logo-size-hero",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "hero-brand-hierarchy",
+      "requirement": "Care Haus brand precedes welcome line and headline",
+      "route": "/",
+      "selectorOrComponent": ".hero-brand-moment / .hero-copy",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "header-navigation-fit",
+      "requirement": "Header navigation and mobile menu fit without overflow",
+      "route": "/",
+      "selectorOrComponent": "Nav",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "approved-asset-verification",
+      "requirement": "Header and hero use the faithful Logo final 1.png derivative without fallback",
+      "route": "/",
+      "selectorOrComponent": "Logo / data-logo-source",
       "implementationStatus": "implemented and verified",
       "screenshotPath": "audit-evidence/site-design-screenshots/preview-home-1440.png",
       "copyVerified": true,
@@ -340,12 +448,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
         "naturalHeight": 800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -378,12 +506,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 144,
+        "displayedHeight": 36,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 264,
+        "displayedHeight": 66,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
         "naturalHeight": 800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -416,12 +564,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 320,
+        "displayedHeight": 80,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-1200.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-1200.jpg",
         "naturalWidth": 800,
         "naturalHeight": 1200,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -454,12 +622,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -492,12 +680,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -530,12 +738,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -568,12 +796,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
         "naturalHeight": 800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -606,12 +854,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -644,12 +912,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -682,12 +970,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -720,12 +1028,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 320,
+        "displayedHeight": 80,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-1200.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-1200.jpg",
         "naturalWidth": 800,
         "naturalHeight": 1200,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -758,12 +1086,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
         "naturalHeight": 800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -796,12 +1144,32 @@
         "Find the care that fits what you need now"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
         "naturalHeight": 1800,
         "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
@@ -832,10 +1200,21 @@
         "Not sure which care pathway fits?"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -858,10 +1237,21 @@
         "A pathway shaped around the service"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -884,10 +1274,21 @@
         "A pathway shaped around the service"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -910,10 +1311,21 @@
         "A pathway shaped around the service"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -936,10 +1348,21 @@
         "A pathway shaped around the service"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -962,10 +1385,21 @@
         "A pathway shaped around the service"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -986,10 +1420,21 @@
         "What would you like help with?"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1010,10 +1455,21 @@
         "Care how you want it, when you need it."
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1037,10 +1493,21 @@
         "Find care that starts by listening"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1061,10 +1528,12 @@
         "Welcome back"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": null,
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1092,10 +1561,21 @@
         "Not sure which care pathway fits?"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 144,
+        "displayedHeight": 36,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1116,10 +1596,21 @@
         "This page is not part of the current Care Haus demo."
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1141,10 +1632,21 @@
         "Quick actions"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1165,10 +1667,12 @@
         "Practice admin workspace"
       ],
       "logo": {
-        "src": "https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
+        "src": "https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": null,
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,

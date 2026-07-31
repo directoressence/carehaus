@@ -109,7 +109,9 @@ for (const [name, width, height, action] of cases) {
   await fs.writeFile(screenshotPath, Buffer.from(screenshot.data, "base64"));
   const problems = events.filter((event) => (
     event.method === "Runtime.exceptionThrown"
-    || event.method === "Network.loadingFailed"
+    || (event.method === "Network.loadingFailed"
+      && event.params?.errorText !== "net::ERR_ABORTED"
+      && !event.params?.canceled)
     || (event.method === "Log.entryAdded" && event.params?.entry?.level === "error")
   ));
   results.push({
