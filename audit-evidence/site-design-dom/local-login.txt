@@ -1,0 +1,13 @@
+Welcome back
+
+Log in to manage your care.
+
+DEMO
+Demo access only. Accounts and sessions exist only in this browser. Do not use a real password or enter real patient information.
+Log in
+Create account
+Email
+Password
+Log in
+
+Demo credentials stay in this browser and are not a production account.

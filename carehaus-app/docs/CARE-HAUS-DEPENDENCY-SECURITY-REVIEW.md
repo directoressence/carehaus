@@ -1,6 +1,6 @@
 # Care Haus Dependency Security Review
 
-Reviewed 2026-07-29 with `npm audit`, dependency-tree inspection, and local
+Reviewed again 2026-07-30 with `npm audit`, dependency-tree inspection, and local
 build/test verification. No force upgrade was used.
 
 ## Findings and actions
@@ -38,3 +38,10 @@ it does not represent 12 independent remotely reachable application flaws.
 Recommended next action: keep Next and ESLint on supported releases, rerun the
 audit during every release candidate, and adopt upstream patched transitive
 versions once available without overrides or force downgrades.
+
+The 2026-07-30 release-candidate rerun produced the same three unresolved
+roots: 12 high-severity affected package nodes in the full development tree and
+3 high-severity affected nodes with development dependencies omitted. There are
+zero critical findings. npm still proposes incompatible forced changes,
+including a Next 9 downgrade and ESLint 10; neither was applied. No dependency
+or lockfile changed during the site-design feedback pass.

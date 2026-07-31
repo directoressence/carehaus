@@ -107,6 +107,21 @@ Fraunces supports editorial headings and Inter supports UI/body typography.
 Logo lettering is always supplied by the approved raster; it is never recreated
 with a web font.
 
+### Typography decision: Avenir Next
+
+No Avenir Next font files, webfont license, or client-supplied delivery rights
+were found in the canonical project. Care Haus therefore does not download,
+imitate, or self-host Avenir Next. Inter remains the legally available,
+high-legibility UI and body family, paired with Fraunces for warm editorial
+headings. This pairing supports the client direction without making clinical
+interfaces decorative. If the client later supplies licensed web files and
+documented delivery rights, the change should be tested across public, patient,
+and staff surfaces before adoption.
+
+Public typography uses restrained weights, readable line lengths, and responsive
+scales. Patient forms retain clear labels and comfortable mobile sizing. Dense
+staff interfaces retain Inter rather than adopting an editorial display face.
+
 Public surfaces remain editorial, patient surfaces task-first, and staff
 surfaces operationally dense. All share focus, semantic colour, spacing,
 radius, and demo-governance rules.

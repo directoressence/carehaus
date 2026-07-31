@@ -1,0 +1,1187 @@
+{
+  "generatedAt": "2026-07-31T00:15:23.270Z",
+  "baseUrl": "http://localhost:3000",
+  "sourceDocument": "/Users/directoressence/Downloads/Site design.pdf",
+  "heroImage": {
+    "sourcePage": "https://www.pexels.com/photo/a-woman-talking-to-her-doctor-4266930/",
+    "localAsset": "/img/care-haus-clinician-consultation.jpg",
+    "license": "Pexels free-to-use stock placeholder; client approval or custom shoot still required"
+  },
+  "searchDecision": "No public search at current content volume; five-category navigation and the guided assessment provide intentional discovery.",
+  "requirements": [
+    {
+      "id": "approved-logo",
+      "requirement": "Approved Care Haus logo remains visible",
+      "route": "/",
+      "selectorOrComponent": "Logo",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "hero-eyebrow",
+      "requirement": "Welcome to Care Haus",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "hero-headline",
+      "requirement": "Care for every phase, stage, and change",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "hero-cta",
+      "requirement": "Explore services and How it works",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "assessment-cta",
+      "requirement": "Guided assessment entry",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "trust-points",
+      "requirement": "Three revised trust points",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "categories",
+      "requirement": "Five public categories",
+      "route": "/care/*",
+      "selectorOrComponent": "Nav / PUBLIC_CATEGORIES / PublicServiceCard",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-services-dropdown.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "how-it-works",
+      "requirement": "Three-step care explanation",
+      "route": "/",
+      "selectorOrComponent": "HowItWorks",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-how.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": "Service-level fulfilment and response-time claims remain approval-gated.",
+      "pass": true
+    },
+    {
+      "id": "why-care-haus",
+      "requirement": "Why Care Haus narrative",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-why.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "four-foundations",
+      "requirement": "Exactly four confirmed foundations",
+      "route": "/",
+      "selectorOrComponent": "Foundations",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-foundations.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "topics-band",
+      "requirement": "Direct health-topics statement",
+      "route": "/",
+      "selectorOrComponent": "#health-topics",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-health-topics.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "no-legacy-hero",
+      "requirement": "No active legacy hero language",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "licensed-language",
+      "requirement": "Licensed-clinician public positioning",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "responsive",
+      "requirement": "No horizontal overflow",
+      "route": "/",
+      "selectorOrComponent": "document.documentElement",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-390.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "browser-clean",
+      "requirement": "No unexpected browser errors",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "patient-staff-smoke",
+      "requirement": "Patient and staff engines render",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "no-public-physician-positioning",
+      "requirement": "No generic physician-only heading",
+      "route": "/",
+      "selectorOrComponent": "public homepage content",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    }
+  ],
+  "routesChecked": [
+    {
+      "name": "home-390",
+      "route": "/",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-390.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
+        "naturalWidth": 533,
+        "naturalHeight": 800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-430",
+      "route": "/",
+      "viewport": "430x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-430.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
+        "naturalWidth": 533,
+        "naturalHeight": 800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-834",
+      "route": "/",
+      "viewport": "834x1112",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-834.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 834,
+      "scrollWidth": 834,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-1200.jpg",
+        "naturalWidth": 800,
+        "naturalHeight": 1200,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-1280",
+      "route": "/",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1280.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-1440",
+      "route": "/",
+      "viewport": "1440x1200",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "services-dropdown",
+      "route": "/",
+      "viewport": "1440x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-services-dropdown.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 1,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "mobile-menu",
+      "route": "/",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-mobile-menu.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
+        "naturalWidth": 533,
+        "naturalHeight": 800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 1,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-services",
+      "route": "/",
+      "viewport": "1440x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-services.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-how",
+      "route": "/",
+      "viewport": "1280x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-how.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-why",
+      "route": "/",
+      "viewport": "1280x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-why.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-foundations",
+      "route": "/",
+      "viewport": "834x1112",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-foundations.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 834,
+      "scrollWidth": 834,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-1200.jpg",
+        "naturalWidth": 800,
+        "naturalHeight": 1200,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-health-topics",
+      "route": "/",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-health-topics.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
+        "naturalWidth": 533,
+        "naturalHeight": 800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "home-footer",
+      "route": "/",
+      "viewport": "1280x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-footer.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/",
+      "statusText": "Care for every phase, stage, and change",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Care for every phase, stage, and change",
+        "Women’s healthcare, across more of life",
+        "Not sure where to begin?",
+        "Care how you want it, when you need it.",
+        "Care, built to a higher standard.",
+        "Care that considers more",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Listening first. Clear options next.",
+        "Straightforward answers",
+        "Find the care that fits what you need now"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": {
+        "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
+        "naturalWidth": 1200,
+        "naturalHeight": 1800,
+        "alt": "A clinician listens while speaking privately with a patient in a calm care setting"
+      },
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "care",
+      "route": "/care",
+      "viewport": "1440x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-care.png",
+      "title": "Women’s Health Services | Care Haus",
+      "pathname": "/care",
+      "statusText": "Care across every phase, stage, and change",
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "headings": [
+        "Care across every phase, stage, and change",
+        "Gynecology and Women’s Health",
+        "Sexual Health Care",
+        "Early Pregnancy and Postpartum Care",
+        "Skin, Hair, and Beauty Care",
+        "Hormone and Weight Care",
+        "Services awaiting category confirmation",
+        "Not sure which care pathway fits?"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "category-1",
+      "route": "/care/gynecology-womens-health",
+      "viewport": "390x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-category-1.png",
+      "title": "Gynecology and Women’s Health | Care Haus",
+      "pathname": "/care/gynecology-womens-health",
+      "statusText": "Gynecology and Women’s Health",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Gynecology and Women’s Health",
+        "Available care pathways",
+        "A pathway shaped around the service"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "category-2",
+      "route": "/care/sexual-health-care",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-category-2.png",
+      "title": "Sexual Health Care | Care Haus",
+      "pathname": "/care/sexual-health-care",
+      "statusText": "Sexual Health Care",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Sexual Health Care",
+        "Available care pathways",
+        "A pathway shaped around the service"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "category-3",
+      "route": "/care/early-pregnancy-postpartum-care",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-category-3.png",
+      "title": "Early Pregnancy and Postpartum Care | Care Haus",
+      "pathname": "/care/early-pregnancy-postpartum-care",
+      "statusText": "Early Pregnancy and Postpartum Care",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Early Pregnancy and Postpartum Care",
+        "Available care pathways",
+        "A pathway shaped around the service"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "category-4",
+      "route": "/care/skin-hair-beauty-care",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-category-4.png",
+      "title": "Skin, Hair, and Beauty Care | Care Haus",
+      "pathname": "/care/skin-hair-beauty-care",
+      "statusText": "Skin, Hair, and Beauty Care",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Skin, Hair, and Beauty Care",
+        "Available care pathways",
+        "A pathway shaped around the service"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "category-5",
+      "route": "/care/hormone-weight-care",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-category-5.png",
+      "title": "Hormone and Weight Care | Care Haus",
+      "pathname": "/care/hormone-weight-care",
+      "statusText": "Hormone and Weight Care",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Hormone and Weight Care",
+        "Available care pathways",
+        "A pathway shaped around the service"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "assessment",
+      "route": "/start",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-assessment.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/start",
+      "statusText": "What would you like help with?",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "What would you like help with?"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "how-it-works",
+      "route": "/how-it-works",
+      "viewport": "834x1112",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-how-it-works.png",
+      "title": "How It Works | Care Haus",
+      "pathname": "/how-it-works",
+      "statusText": "Care how you want it, when you need it.",
+      "clientWidth": 834,
+      "scrollWidth": 834,
+      "headings": [
+        "Care how you want it, when you need it."
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "why-care-haus",
+      "route": "/why-care-haus",
+      "viewport": "1280x1000",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-why-care-haus.png",
+      "title": "Why Care Haus | Care Haus",
+      "pathname": "/why-care-haus",
+      "statusText": "Care, built to a higher standard.",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Care, built to a higher standard.",
+        "What thoughtful care asks of us",
+        "Nothing about your health is too awkward, complicated or insignificant to discuss here.",
+        "Find care that starts by listening"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "login",
+      "route": "/login",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-login.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/login",
+      "statusText": "Welcome back",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Welcome back"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "book-entry",
+      "route": "/care",
+      "viewport": "430x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-book-entry.png",
+      "title": "Women’s Health Services | Care Haus",
+      "pathname": "/care",
+      "statusText": "Care across every phase, stage, and change",
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "headings": [
+        "Care across every phase, stage, and change",
+        "Gynecology and Women’s Health",
+        "Sexual Health Care",
+        "Early Pregnancy and Postpartum Care",
+        "Skin, Hair, and Beauty Care",
+        "Hormone and Weight Care",
+        "Services awaiting category confirmation",
+        "Not sure which care pathway fits?"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "not-found",
+      "route": "/this-route-does-not-exist",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-not-found.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/this-route-does-not-exist",
+      "statusText": "This page is not part of the current Care Haus demo.",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "This page is not part of the current Care Haus demo."
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "patient-smoke",
+      "route": "/account",
+      "viewport": "390x844",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-patient-smoke.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/account",
+      "statusText": "Hi, Riley",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "headings": [
+        "Hi, Riley",
+        "Quick actions"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    },
+    {
+      "name": "staff-smoke",
+      "route": "/staff",
+      "viewport": "1280x900",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-staff-smoke.png",
+      "title": "Care Haus | Connected Virtual & In-Person Care",
+      "pathname": "/staff",
+      "statusText": "Practice admin workspace",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "headings": [
+        "Practice admin workspace"
+      ],
+      "logo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320
+      },
+      "hero": null,
+      "openMenus": 0,
+      "horizontalOverflow": false,
+      "browserProblems": [],
+      "pass": true
+    }
+  ],
+  "summary": {
+    "cases": 27,
+    "passedCases": 27,
+    "overflowCases": [],
+    "browserProblemCases": [],
+    "failedRequirements": [],
+    "pass": true
+  }
+}
