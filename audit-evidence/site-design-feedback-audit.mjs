@@ -100,6 +100,21 @@ for (const testCase of cases) {
       const logo=[...document.images].find(image=>image.src.includes("/brand/care-haus-logo-primary"));
       const hero=document.querySelector(".hero-editorial-image img");
       const bodyText=document.body.innerText;
+      const logoDetails=(element)=>{
+        if(!element) return null;
+        const image=element.querySelector("img");
+        const box=element.getBoundingClientRect();
+        return {
+          src:image?.currentSrc||image?.src||null,
+          naturalWidth:image?.naturalWidth||0,
+          naturalHeight:image?.naturalHeight||0,
+          displayedWidth:Number(box.width.toFixed(2)),
+          displayedHeight:Number(box.height.toFixed(2)),
+          alt:image?.alt??null,
+          fallbackVisible:Boolean(element.querySelector(".brand-logo-fallback")),
+          source:element.dataset.logoSource||null
+        };
+      };
       return {
         title:document.title,
         pathname:location.pathname,
@@ -109,6 +124,8 @@ for (const testCase of cases) {
         bodyText,
         headings:[...document.querySelectorAll("h1,h2")].map(heading=>heading.innerText.trim()),
         logo:logo?{src:logo.currentSrc||logo.src,naturalWidth:logo.naturalWidth,naturalHeight:logo.naturalHeight}:null,
+        headerLogo:logoDetails(document.querySelector('[data-logo-placement="header"]')),
+        heroBrandLogo:logoDetails(document.querySelector('[data-logo-placement="hero"]')),
         hero:hero?{src:hero.currentSrc||hero.src,naturalWidth:hero.naturalWidth,naturalHeight:hero.naturalHeight,alt:hero.alt}:null,
         openMenus:[...document.querySelectorAll("nav details[open]")].length,
         horizontalOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1
@@ -145,8 +162,16 @@ const publicText = routesChecked
   .filter((item) => !item.name.includes("patient") && !item.name.includes("staff"))
   .map((item) => item.headings.join(" "))
   .join(" ");
+const homepageResponsiveCases = routesChecked.filter((item) => /^home-(390|430|834|1280|1440)$/.test(item.name));
+const approvedAssetSuffix = "/brand/care-haus-logo-primary.png";
 const requirements = [
   ["approved-logo", "Approved Care Haus logo remains visible", routesChecked.every((item) => Boolean(item.logo))],
+  ["enlarged-header-logo", "Enlarged top-left homepage logo", homepageResponsiveCases.every((item)=>item.headerLogo?.displayedWidth >= 132 && item.headerLogo?.src.endsWith(approvedAssetSuffix))],
+  ["centered-hero-logo", "Centered approved logo in the homepage hero", homepageResponsiveCases.every((item)=>item.heroBrandLogo?.displayedWidth >= 240 && item.heroBrandLogo?.src.endsWith(approvedAssetSuffix))],
+  ["responsive-logo-sizing", "Responsive header and hero logo sizing", JSON.stringify(homepageResponsiveCases.map((item)=>[item.headerLogo?.displayedWidth,item.heroBrandLogo?.displayedWidth]))===JSON.stringify([[132,240],[144,264],[160,320],[184,384],[200,416]])],
+  ["hero-brand-hierarchy", "Care Haus brand precedes welcome line and headline", homeText.indexOf("Welcome to Care Haus") < homeText.indexOf("Care for every phase, stage, and change")],
+  ["header-navigation-fit", "Header navigation and mobile menu fit without overflow", ["services-dropdown","mobile-menu"].every((name)=>routesChecked.find((item)=>item.name===name)?.openMenus===1) && routesChecked.every((item)=>!item.horizontalOverflow)],
+  ["approved-asset-verification", "Header and hero use the faithful Logo final 1.png derivative without fallback", homepageResponsiveCases.every((item)=>[item.headerLogo,item.heroBrandLogo].every((logoItem)=>logoItem?.source==="Logo final 1.png" && logoItem?.naturalWidth===1280 && logoItem?.naturalHeight===320 && !logoItem?.fallbackVisible))],
   ["hero-eyebrow", "Welcome to Care Haus", homeText.includes("WELCOME TO CARE HAUS") || homeText.includes("Welcome to Care Haus")],
   ["hero-headline", "Care for every phase, stage, and change", homeText.includes("Care for every phase, stage, and change")],
   ["hero-cta", "Explore services and How it works", homeText.includes("Explore services") && homeText.includes("How it works")],
@@ -181,6 +206,12 @@ const report = {
     route: id === "categories" ? "/care/*" : "/",
     selectorOrComponent: ({
       "approved-logo": "Logo",
+      "enlarged-header-logo": 'Logo[size="header"]',
+      "centered-hero-logo": 'Logo[size="hero"]',
+      "responsive-logo-sizing": ".brand-logo-size-header / .brand-logo-size-hero",
+      "hero-brand-hierarchy": ".hero-brand-moment / .hero-copy",
+      "header-navigation-fit": "Nav",
+      "approved-asset-verification": "Logo / data-logo-source",
       "categories": "Nav / PUBLIC_CATEGORIES / PublicServiceCard",
       "how-it-works": "HowItWorks",
       "four-foundations": "Foundations",

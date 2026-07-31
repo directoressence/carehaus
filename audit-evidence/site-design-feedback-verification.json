@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-31T00:15:23.270Z",
+  "generatedAt": "2026-07-31T00:38:46.299Z",
   "baseUrl": "http://localhost:3000",
   "sourceDocument": "/Users/directoressence/Downloads/Site design.pdf",
   "heroImage": {
@@ -14,6 +14,114 @@
       "requirement": "Approved Care Haus logo remains visible",
       "route": "/",
       "selectorOrComponent": "Logo",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "enlarged-header-logo",
+      "requirement": "Enlarged top-left homepage logo",
+      "route": "/",
+      "selectorOrComponent": "Logo[size=\"header\"]",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "centered-hero-logo",
+      "requirement": "Centered approved logo in the homepage hero",
+      "route": "/",
+      "selectorOrComponent": "Logo[size=\"hero\"]",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "responsive-logo-sizing",
+      "requirement": "Responsive header and hero logo sizing",
+      "route": "/",
+      "selectorOrComponent": ".brand-logo-size-header / .brand-logo-size-hero",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "hero-brand-hierarchy",
+      "requirement": "Care Haus brand precedes welcome line and headline",
+      "route": "/",
+      "selectorOrComponent": ".hero-brand-moment / .hero-copy",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "header-navigation-fit",
+      "requirement": "Header navigation and mobile menu fit without overflow",
+      "route": "/",
+      "selectorOrComponent": "Nav",
+      "implementationStatus": "implemented and verified",
+      "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
+      "copyVerified": true,
+      "responsiveStatesVerified": [
+        "390",
+        "430",
+        "834",
+        "1280",
+        "1440"
+      ],
+      "remainingClientDecision": null,
+      "pass": true
+    },
+    {
+      "id": "approved-asset-verification",
+      "requirement": "Header and hero use the faithful Logo final 1.png derivative without fallback",
+      "route": "/",
+      "selectorOrComponent": "Logo / data-logo-source",
       "implementationStatus": "implemented and verified",
       "screenshotPath": "audit-evidence/site-design-screenshots/local-home-1440.png",
       "copyVerified": true,
@@ -344,6 +452,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
@@ -381,6 +509,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 144,
+        "displayedHeight": 36,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 264,
+        "displayedHeight": 66,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
@@ -420,6 +568,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 320,
+        "displayedHeight": 80,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-1200.jpg",
         "naturalWidth": 800,
@@ -457,6 +625,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
@@ -496,6 +684,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
@@ -533,6 +741,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
@@ -572,6 +800,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
         "naturalWidth": 533,
@@ -609,6 +857,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 416,
+        "displayedHeight": 104,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
@@ -648,6 +916,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
@@ -685,6 +973,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
@@ -724,6 +1032,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 320,
+        "displayedHeight": 80,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-1200.jpg",
         "naturalWidth": 800,
@@ -761,6 +1089,26 @@
         "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
         "naturalWidth": 1280,
         "naturalHeight": 320
+      },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 240,
+        "displayedHeight": 60,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
       },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation-800.jpg",
@@ -800,6 +1148,26 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 384,
+        "displayedHeight": 96,
+        "alt": "",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
       "hero": {
         "src": "http://localhost:3000/img/care-haus-clinician-consultation.jpg",
         "naturalWidth": 1200,
@@ -836,6 +1204,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 200,
+        "displayedHeight": 50,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -862,6 +1241,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -888,6 +1278,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -914,6 +1315,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -940,6 +1352,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -966,6 +1389,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -990,6 +1424,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1014,6 +1459,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 160,
+        "displayedHeight": 40,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1041,6 +1497,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 184,
+        "displayedHeight": 46,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1065,6 +1532,8 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": null,
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1096,6 +1565,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 144,
+        "displayedHeight": 36,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1120,6 +1600,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1145,6 +1636,17 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": {
+        "src": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 132,
+        "displayedHeight": 33,
+        "alt": "Care Haus",
+        "fallbackVisible": false,
+        "source": "Logo final 1.png"
+      },
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,
@@ -1169,6 +1671,8 @@
         "naturalWidth": 1280,
         "naturalHeight": 320
       },
+      "headerLogo": null,
+      "heroBrandLogo": null,
       "hero": null,
       "openMenus": 0,
       "horizontalOverflow": false,

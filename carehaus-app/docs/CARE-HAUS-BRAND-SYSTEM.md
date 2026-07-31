@@ -44,9 +44,18 @@ loads `/brand/care-haus-logo-primary.png`, declares its 1280 × 320 intrinsic
 size, prevents layout shift, and exposes an accessible text fallback only after
 an image-load failure.
 
-- Public desktop header: 32 px artwork height.
-- Public mobile header: 28 px artwork height.
-- Patient portal header: inherited public header, 32/28 px.
+- Public and patient header:
+  - 390 px viewport: 132 × 33 CSS pixels.
+  - 430–767 px: 144 × 36 CSS pixels.
+  - 768–1023 px: 160 × 40 CSS pixels.
+  - 1024–1399 px: 184 × 46 CSS pixels.
+  - 1400 px and above: 200 × 50 CSS pixels.
+- Homepage hero:
+  - 390–429 px: 240 × 60 CSS pixels.
+  - 430–767 px: 264 × 66 CSS pixels.
+  - 768–1023 px: 320 × 80 CSS pixels.
+  - 1024–1399 px: 384 × 96 CSS pixels.
+  - 1400 px and above: 416 × 104 CSS pixels.
 - Staff login: 36 px.
 - Staff workspace header: 28 px.
 - Telehealth dark shell: approved logo inside a 36 px light plate.
@@ -56,6 +65,12 @@ an image-load failure.
 The full approved logo remains visible on mobile. No invented `CH` compact mark
 is permitted.
 
+The homepage uses two intentional placements from this same component. The
+header instance is the accessible home identity. The centered hero instance is
+decorative (`alt=""` and `aria-hidden`) so screen readers do not announce the
+same brand twice before the heading. Both reserve their exact responsive box
+before the image loads, preventing cumulative layout shift.
+
 ## Surface and responsive rules
 
 - On cream, white, and other light surfaces, render the transparent primary
@@ -63,9 +78,17 @@ is permitted.
 - On dark surfaces, use the standard light brand plate supplied by the shared
   component. Do not invert, filter, recolour, or substitute a legacy wordmark.
 - Preserve the 4:1 artwork ratio and use `object-fit: contain`.
-- Do not display below 112 CSS pixels wide in navigation.
+- Do not display below 132 CSS pixels wide in current public navigation.
+- The hero lockup is centered above the welcome eyebrow with 28–36 CSS pixels
+  of separation from the content grid, depending on viewport.
 - Maintain clear space of at least one-quarter of the displayed artwork height
   around the lockup. The dark plate includes controlled internal clear space.
+- Do not display the 1280 × 320 raster above 416 × 104 CSS pixels in current
+  layouts. This keeps the source comfortably above a 3× pixel-density ratio at
+  its largest use.
+- Mobile places the clinician image after the assessment link and before the
+  trust points, keeping the primary action and a meaningful image crop visible
+  without shrinking the hero logo.
 - Never stretch, squash, trace, retype, or crop into the approved artwork.
 - Text “Care Haus” is normal prose when used in sentences and labels; it is not
   an alternative visible wordmark.

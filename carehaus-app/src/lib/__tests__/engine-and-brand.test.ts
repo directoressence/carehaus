@@ -77,10 +77,19 @@ describe("client-directed public experience", () => {
   it("uses the approved hero hierarchy and destinations", () => {
     expect(home).toContain("Welcome to Care Haus");
     expect(home).toContain("Care for every phase, stage, and change");
+    expect(home).toContain('<Logo size="hero" placement="hero" decorative priority />');
+    expect(navigation).toContain('<Logo compact priority size="header" placement="header" />');
     expect(home).toContain('href="/care" className="btn">Explore services');
     expect(home).toContain('href="/how-it-works"');
     expect(home).toContain('href="/start"');
     expect(home).not.toMatch(/Care for what|Get treated|No insurance needed|Free discreet shipping/);
+  });
+
+  it("keeps repeated hero branding decorative while the header remains the accessible identity", () => {
+    const component = readFileSync(resolve(process.cwd(), "src/components/Logo.tsx"), "utf8");
+    expect(component).toContain('alt={decorative ? "" : "Care Haus"}');
+    expect(component).toContain("aria-hidden={decorative || undefined}");
+    expect(navigation).toContain('aria-label="Care Haus home"');
   });
 
   it("retains login and routes Book Now through service selection", () => {

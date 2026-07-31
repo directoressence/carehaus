@@ -17,8 +17,10 @@ export default function Nav() {
 
   return (
     <nav className="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-line" aria-label="Primary navigation">
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-10 py-3.5 flex items-center justify-between gap-3">
-        <Link href="/" aria-label="Care Haus home"><Logo compact priority className="h-[28px] sm:h-[32px]" /></Link>
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-8 xl:px-10 py-2.5 flex items-center justify-between gap-3">
+        <Link href="/" aria-label="Care Haus home" className="flex-none">
+          <Logo compact priority size="header" placement="header" />
+        </Link>
 
         <div className="hidden lg:flex items-center gap-7 text-[15px] font-semibold text-body">
           <details ref={servicesMenu} className="relative group" onKeyDown={(event) => closeOnEscape(event, servicesMenu)}>

@@ -3,6 +3,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Foundations from "@/components/Foundations";
 import HowItWorks from "@/components/HowItWorks";
+import Logo from "@/components/Logo";
 import { PUBLIC_CATEGORIES, servicesForPublicCategory } from "@/lib/services";
 import { IconChannels, IconClinician, IconPricing } from "@/components/icons";
 
@@ -42,21 +43,39 @@ export default function Home() {
       <Nav />
       <main>
         <header className="bg-surface">
-          <div className="max-w-[1200px] mx-auto px-6 sm:px-10 grid lg:grid-cols-[1.03fr_.97fr] gap-10 lg:gap-14 items-center py-14 lg:py-20">
-            <div>
-              <span className="text-xs uppercase tracking-[.16em] text-clay-dark font-semibold">Welcome to Care Haus</span>
-              <h1 className="text-[clamp(42px,5.6vw,68px)] my-5 leading-[1.03] max-w-[680px]">Care for every phase, stage, and change</h1>
-              <p className="text-[clamp(17px,1.6vw,20px)] text-body max-w-[610px] leading-relaxed">
-                You know your body. Our licensed clinicians bring the expertise, clear options and thoughtful support to help you care for it—without judgment, pressure or guesswork.
-              </p>
-              <div className="flex gap-3 flex-wrap mt-8">
-                <Link href="/care" className="btn">Explore services</Link>
-                <Link href="/how-it-works" className="btn btn-ghost">How it works</Link>
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10 py-9 sm:py-11 lg:py-12">
+            <div className="hero-brand-moment">
+              <Logo size="hero" placement="hero" decorative priority />
+            </div>
+            <div className="hero-content-grid">
+              <div className="hero-copy">
+                <span className="text-xs uppercase tracking-[.16em] text-clay-dark font-semibold">Welcome to Care Haus</span>
+                <h1 className="text-[clamp(42px,5.6vw,68px)] my-5 leading-[1.03] max-w-[680px]">Care for every phase, stage, and change</h1>
+                <p className="text-[clamp(17px,1.6vw,20px)] text-body max-w-[610px] leading-relaxed">
+                  You know your body. Our licensed clinicians bring the expertise, clear options and thoughtful support to help you care for it—without judgment, pressure or guesswork.
+                </p>
+                <div className="flex gap-3 flex-wrap mt-8">
+                  <Link href="/care" className="btn">Explore services</Link>
+                  <Link href="/how-it-works" className="btn btn-ghost">How it works</Link>
+                </div>
+                <Link href="/start" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-clay-dark hover:text-clay mt-3">
+                  Not sure where to begin? Let us help you find the right care <span aria-hidden>→</span>
+                </Link>
               </div>
-              <Link href="/start" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-clay-dark hover:text-clay mt-3">
-                Not sure where to begin? Let us help you find the right care <span aria-hidden>→</span>
-              </Link>
-              <div className="hero-trust-grid mt-7">
+              <div className="hero-editorial-image">
+                <picture>
+                  <source media="(max-width: 600px)" srcSet="/img/care-haus-clinician-consultation-800.jpg" />
+                  <source media="(max-width: 1200px)" srcSet="/img/care-haus-clinician-consultation-1200.jpg" />
+                  <img
+                    src="/img/care-haus-clinician-consultation.jpg"
+                    width={1200}
+                    height={1800}
+                    alt="A clinician listens while speaking privately with a patient in a calm care setting"
+                    fetchPriority="high"
+                  />
+                </picture>
+              </div>
+              <div className="hero-trust-grid">
                 {[
                   [IconClinician, "Personalized, private clinical care"],
                   [IconPricing, "Transparent cash-pay pricing"],
@@ -71,19 +90,6 @@ export default function Home() {
                   );
                 })}
               </div>
-            </div>
-            <div className="hero-editorial-image">
-              <picture>
-                <source media="(max-width: 600px)" srcSet="/img/care-haus-clinician-consultation-800.jpg" />
-                <source media="(max-width: 1200px)" srcSet="/img/care-haus-clinician-consultation-1200.jpg" />
-                <img
-                  src="/img/care-haus-clinician-consultation.jpg"
-                  width={1200}
-                  height={1800}
-                  alt="A clinician listens while speaking privately with a patient in a calm care setting"
-                  fetchPriority="high"
-                />
-              </picture>
             </div>
           </div>
         </header>

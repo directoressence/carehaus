@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-07-31T00:29:32.976Z",
+  "phase": "before",
+  "baseUrl": "http://localhost:3000",
+  "approvedSource": "Logo final 1.png",
+  "approvedAsset": "/brand/care-haus-logo-primary.png",
+  "cases": [
+    {
+      "name": "home-390",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-home-390.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 112,
+        "displayedHeight": 28,
+        "imageWidth": 112,
+        "imageHeight": 28,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 506.61,
+        "bottom": 557.83,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 175.39,
+        "bottom": 316.48
+      },
+      "heroImage": {
+        "top": 801.83,
+        "height": 256.5,
+        "visiblePixels": 42.17
+      },
+      "menuOpen": 0,
+      "browserProblems": []
+    },
+    {
+      "name": "home-430",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-home-430.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 112,
+        "displayedHeight": 28,
+        "imageWidth": 112,
+        "imageHeight": 28,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 430,
+        "height": 900
+      },
+      "document": {
+        "width": 430,
+        "clientWidth": 430
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 478.98,
+        "bottom": 530.2,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 175.39,
+        "bottom": 316.48
+      },
+      "heroImage": {
+        "top": 774.2,
+        "height": 286.5,
+        "visiblePixels": 125.8
+      },
+      "menuOpen": 0,
+      "browserProblems": []
+    },
+    {
+      "name": "home-834",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-home-834.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 128,
+        "displayedHeight": 32,
+        "imageWidth": 128,
+        "imageHeight": 32,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "document": {
+        "width": 834,
+        "clientWidth": 834
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 414.86,
+        "bottom": 466.08,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 175.39,
+        "bottom": 279.98
+      },
+      "heroImage": {
+        "top": 623.77,
+        "height": 565.5,
+        "visiblePixels": 488.23
+      },
+      "menuOpen": 0,
+      "browserProblems": []
+    },
+    {
+      "name": "home-1280",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-home-1280.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 128,
+        "displayedHeight": 32,
+        "imageWidth": 128,
+        "imageHeight": 32,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 1280,
+        "height": 1000
+      },
+      "document": {
+        "width": 1280,
+        "clientWidth": 1280
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 609.86,
+        "bottom": 661.08,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 199.39,
+        "bottom": 427.86
+      },
+      "heroImage": {
+        "top": 272.36,
+        "height": 387.03,
+        "visiblePixels": 387.03
+      },
+      "menuOpen": 0,
+      "browserProblems": []
+    },
+    {
+      "name": "home-1440",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-home-1440.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 128,
+        "displayedHeight": 32,
+        "imageWidth": 128,
+        "imageHeight": 32,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 1440,
+        "height": 1200
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 609.86,
+        "bottom": 661.08,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 199.39,
+        "bottom": 427.86
+      },
+      "heroImage": {
+        "top": 272.36,
+        "height": 387.03,
+        "visiblePixels": 387.03
+      },
+      "menuOpen": 0,
+      "browserProblems": []
+    },
+    {
+      "name": "desktop-dropdown",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-desktop-dropdown.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 128,
+        "displayedHeight": 32,
+        "imageWidth": 128,
+        "imageHeight": 32,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 609.86,
+        "bottom": 661.08,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 199.39,
+        "bottom": 427.86
+      },
+      "heroImage": {
+        "top": 272.36,
+        "height": 387.03,
+        "visiblePixels": 387.03
+      },
+      "menuOpen": 1,
+      "browserProblems": []
+    },
+    {
+      "name": "mobile-menu",
+      "screenshotPath": "audit-evidence/brand-presence-screenshots/before-mobile-menu.png",
+      "pathname": "/",
+      "headerLogo": {
+        "asset": "http://localhost:3000/brand/care-haus-logo-primary.png",
+        "source": "Logo final 1.png",
+        "fallbackVisible": false,
+        "alt": "Care Haus",
+        "naturalWidth": 1280,
+        "naturalHeight": 320,
+        "displayedWidth": 112,
+        "displayedHeight": 28,
+        "imageWidth": 112,
+        "imageHeight": 28,
+        "aspectRatio": 4
+      },
+      "heroLogo": null,
+      "logoCount": 2,
+      "legacyMatches": [],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "horizontalOverflow": false,
+      "primaryCta": {
+        "top": 506.61,
+        "bottom": 557.83,
+        "visibleAboveFold": true
+      },
+      "headline": {
+        "top": 175.39,
+        "bottom": 316.48
+      },
+      "heroImage": {
+        "top": 801.83,
+        "height": 256.5,
+        "visiblePixels": 42.17
+      },
+      "menuOpen": 1,
+      "browserProblems": []
+    }
+  ],
+  "summary": {
+    "caseCount": 7,
+    "overflowCases": [],
+    "browserProblemCases": [],
+    "legacyLogoCases": [],
+    "missingHeaderLogoCases": [],
+    "missingHeroLogoCases": [
+      "home-390",
+      "home-430",
+      "home-834",
+      "home-1280",
+      "home-1440",
+      "desktop-dropdown",
+      "mobile-menu"
+    ],
+    "pass": false
+  }
+}
