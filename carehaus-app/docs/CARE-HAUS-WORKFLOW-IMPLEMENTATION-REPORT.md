@@ -95,3 +95,10 @@ Local release-candidate checks for this pass:
 - npm audit: three unresolved production-tree high-severity transitive findings
   (`postcss` and `sharp` through Next), documented in the dependency security
   review; no forced downgrade or incompatible override applied.
+
+The single final direct Netlify draft is:
+
+`https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app`
+
+Its 27-case responsive audit passes. The primary project URL was not promoted,
+no custom domain was attached, and no GitHub push was made.

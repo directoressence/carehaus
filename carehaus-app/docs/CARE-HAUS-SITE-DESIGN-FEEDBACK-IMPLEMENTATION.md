@@ -155,3 +155,15 @@ The verification audit covers 390, 430, 834, 1280, and 1440 pixel layouts,
 dropdown and mobile navigation states, all five category destinations, public
 content routes, 404, patient smoke, and staff smoke. Final counts and preview
 evidence are recorded after the release-candidate gate.
+
+## Netlify release-candidate evidence
+
+One direct, non-production Netlify draft was created after all local gates:
+
+`https://6a6be94710552dce7356c5bd--carehaus-live-25346.netlify.app`
+
+The same 27-case Chrome audit passed against that draft with zero overflow,
+browser-problem, approved-logo, or requirement failures. Preview evidence is in
+`audit-evidence/site-design-feedback-preview-verification.json` and the
+`preview-*` screenshot/DOM files. No GitHub push, production promotion, or
+custom-domain change occurred.

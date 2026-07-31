@@ -1,0 +1,57 @@
+Practice admin
+Practice Admin
+Practice administrator · Operations
+PA
+Sign out
+DEMO
+Demonstration permissions. Seeded names, credentials, roles, and restrictions are fictional demonstration data. Access is not enforced by a production identity provider.
+Practice admin workspace
+
+Operations, staffing, access, finance, inventory, and compliance.
+
+↻ Refresh
+Total bookings
+0
+Revenue
+$0
+Active patients
+0
+Staff accounts
+9
+Overview
+Operations
+Front desk
+Patient pipeline
+Referrals
+Finance
+Marketing
+Inventory4 low
+Staff & access
+Audit log
+Top treatments
+Virtual vs in-person
+This week's schedule
+No upcoming appointments. Bookings appear here as a daily agenda.
+EMR / FHIR integration
+Local mock
+
+The app speaks HL7 FHIR, so Cerbo (or any EMR) plugs in by setting a base URL + auth — no UI changes. Target: (not set — using local mock)
+
+PATIENT
+1
+APPOINTMENT
+0
+OBSERVATION
+0
+MEDICATIONREQUEST
+0
+Patient
+Appointment
+Encounter
+Observation
+Procedure
+MedicationRequest
+
+Set NEXT_PUBLIC_EMR_BASE_URL + auth (Cerbo API key / SMART-on-FHIR token) to switch every call from mock to live. No UI changes required.
+
+Access model: Demonstration role · future server-enforced policy. In production each role is a Keycloak account with MFA; this demo simulates the same permissions client-side.

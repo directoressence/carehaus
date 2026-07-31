@@ -87,7 +87,7 @@ for (const testCase of cases) {
   if (testCase.seed) {
     await send("Runtime.evaluate", { expression: patientSeed });
     await send("Runtime.evaluate", { expression: testCase.seed });
-    await send("Page.reload");
+    await send("Page.navigate", { url: `${base}${testCase.path}` });
     await wait(base.startsWith("https:") ? 2200 : 1000);
   }
   if (testCase.action) {
