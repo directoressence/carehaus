@@ -22,11 +22,11 @@ production foundation—not live clinical software or a certified medical record
 
 ## 2. Canonical source of truth
 
-- Repository URL: `<GITHUB_REPOSITORY_URL — owner to confirm before handoff>`
+- Repository URL: `https://github.com/directoressence/carehaus`
 - Canonical application root: `carehaus-app/`
 - Release branch: `feat/care-haus-foundation-strengthening`
-- Release-candidate SHA before this handoff:
-  `bd422a98f09e2336e7b1792d77c53b842872ea3a`
+- Product release-candidate SHA before the local Architecture Gate:
+  `d7dfc6eca5b46bbd0b053f8ad2c39fea3a8bfad0`
 - Inspected non-production preview:
   `https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app`
 - Netlify site: `carehaus-live-25346`
@@ -43,7 +43,7 @@ must build `carehaus-app/`, never the root prototype.
 Supported toolchain: Node 24 and npm. From any checkout:
 
 ```bash
-git clone <GITHUB_REPOSITORY_URL>
+git clone https://github.com/directoressence/carehaus.git
 cd carehaus
 git checkout feat/care-haus-foundation-strengthening
 cd carehaus-app
@@ -246,11 +246,11 @@ social artwork. See `CARE-HAUS-BRAND-SYSTEM.md` and
   asset caching.
 
 The inspected preview was created through the existing direct Netlify workflow.
-The release branch has no configured upstream, and Git-linked deploy ownership
-has not been verified end to end. Formalize repository linkage, permissions,
-branch previews, and `main` production protection before relying on Netlify as
-the release source of truth. Production should not be promoted because identity,
-data, vendor, clinical, legal, and operational boundaries remain unresolved.
+The release branch now tracks its GitHub remote, but Netlify remains intentionally
+unlinked from GitHub. Formalize deployment permissions, branch previews, and
+production protection only after the Architecture Gate is approved. Production
+should not be promoted because identity, data, vendor, clinical, legal, and
+operational boundaries remain unresolved.
 
 ## 11. Quality state
 
@@ -427,7 +427,26 @@ Acceptance criteria:
   backups, and rollback verified.
 - Exclusions: unreviewed broad launch or migration of demo data.
 
-## 15. Handoff acceptance checklist
+## 15. Architecture Gate
+
+The production proposal has been converted into a local, reviewable
+documentation package. No architecture decision is accepted merely because it
+is documented. Begin with:
+
+- `docs/CARE-HAUS-PLATFORM-OPTIONS.md`
+- `docs/CARE-HAUS-IDENTITY-VENDOR-REVIEW.md`
+- `docs/CARE-HAUS-OWNER-ARCHITECTURE-DECISIONS.md`
+- `docs/architecture/ADR-001-runtime-and-hosting.md` through
+  `ADR-015-testing-strategy.md`
+- `docs/architecture/CARE-HAUS-DATA-FLOWS.md`
+- `docs/security/CARE-HAUS-THREAT-MODEL.md`
+- `docs/cerbo/CERBO-SANDBOX-ACCESS-REQUEST.md`
+
+The gate contains recommendations, cost assumptions, vendor questions, and
+required evidence. It authorizes no cloud account, runtime change, identity
+configuration, Cerbo connection, Netlify change, domain, or real patient data.
+
+## 16. Handoff acceptance checklist
 
 The incoming engineer should be able to:
 

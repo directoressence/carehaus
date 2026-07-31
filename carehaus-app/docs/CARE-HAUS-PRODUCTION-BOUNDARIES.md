@@ -1,5 +1,10 @@
 # Care Haus Production Boundaries
 
+The Architecture Gate preserves these boundaries. Its recommended minimum
+orchestration schema is documented in
+`architecture/CARE-HAUS-ORCHESTRATION-DATA-MODEL.md`; no architecture
+recommendation authorizes Care Haus to become a parallel EMR.
+
 The current app is suitable for marketing and controlled fictional-data demonstrations only.
 
 Production patient/staff use requires:

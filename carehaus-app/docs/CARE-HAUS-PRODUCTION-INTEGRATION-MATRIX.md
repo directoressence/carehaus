@@ -4,6 +4,13 @@ Nothing in this matrix is connected in production. Candidate vendors and Cerbo
 capabilities are hypotheses until contracts, current vendor documentation, and
 sandbox tests confirm them.
 
+The Architecture Gate refines these hypotheses in
+`architecture/CARE-HAUS-ORCHESTRATION-DATA-MODEL.md`,
+`architecture/CARE-HAUS-WEBHOOK-AND-RECONCILIATION-DESIGN.md`,
+`cerbo/CERBO-ENDPOINT-VALIDATION-MATRIX.md`, and
+`CARE-HAUS-PLATFORM-OPTIONS.md`. Where an older row conflicts with those
+documents, the stricter unverified status and smaller data boundary apply.
+
 | Capability | Current demonstration | Proposed owner / candidate | Credentials and server boundary | Data and sensitivity | Webhook, retries, idempotency, monitoring | Decision / implementation |
 |---|---|---|---|---|---|---|
 | Cerbo patient records | Browser-local user and FHIR-shaped Patient | Cerbo as clinical system of record; Care Haus orchestration | Cerbo tenant/API credentials, server-only | Identity, demographics, PHI; high | Confirm webhook support; matching/reconciliation, idempotent upsert, audited failures | Owner/vendor decision; adapter placeholder only |

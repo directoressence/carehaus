@@ -22,6 +22,11 @@ Start with:
 3. a secure server-side data and integration boundary; and
 4. a Cerbo sandbox using synthetic test patients only.
 
+Before implementation, review the local Architecture Gate under
+`docs/architecture/`, `docs/security/`, and `docs/cerbo/`, plus
+`CARE-HAUS-OWNER-ARCHITECTURE-DECISIONS.md`. All ADRs remain proposed or
+pending until their named evidence and approvals exist.
+
 Return an architecture proposal before major production implementation. Replace
 unsafe boundaries behind stable product interfaces instead of replacing the
 product with disconnected forms or vendor screens.

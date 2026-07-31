@@ -1,5 +1,10 @@
 # Care Haus Security and Privacy Handoff
 
+The formal Architecture Gate threat register is
+`security/CARE-HAUS-THREAT-MODEL.md`; proposed trust boundaries and sensitive
+flows are in `architecture/CARE-HAUS-DATA-FLOWS.md`. Those documents describe
+controls to implement and test. They are not evidence that controls exist.
+
 This document lists requirements to assess and implement before production
 healthcare use. It does not claim HIPAA compliance or legal sufficiency.
 
