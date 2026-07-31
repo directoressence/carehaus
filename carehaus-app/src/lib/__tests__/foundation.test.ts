@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { ASSESSMENT_QUESTIONS, assessmentResult } from "../assessment";
 import { DEMO_COPY, DEMO_MODE } from "../demo";
 import { canAccess, ROLES } from "../roles";
-import { SERVICES } from "../services";
+import { PUBLIC_CATEGORIES, SERVICES, servicesForPublicCategory } from "../services";
 import { createJourney, DEMO_ADAPTERS } from "../workflow";
 
 describe("demo governance", () => {
@@ -51,6 +51,19 @@ describe("service catalogue and assessment", () => {
     const result = assessmentResult({ concern: "vaginal", "vaginal-detail": "unsure" });
     expect(result.services.length).toBeGreaterThan(1);
     expect(result.rationale).toContain("care category");
+  });
+
+  it("maps all five client categories to functioning catalogue destinations", () => {
+    expect(PUBLIC_CATEGORIES.map((category) => category.name)).toEqual([
+      "Gynecology and Women’s Health",
+      "Sexual Health Care",
+      "Early Pregnancy and Postpartum Care",
+      "Skin, Hair, and Beauty Care",
+      "Hormone and Weight Care",
+    ]);
+    for (const category of PUBLIC_CATEGORIES) {
+      expect(servicesForPublicCategory(category.slug).length).toBeGreaterThan(0);
+    }
   });
 });
 

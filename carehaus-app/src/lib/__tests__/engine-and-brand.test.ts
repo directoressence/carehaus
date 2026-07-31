@@ -69,3 +69,27 @@ describe("approved logo integration", () => {
     expect(png.readUInt32BE(20)).toBe(320);
   });
 });
+
+describe("client-directed public experience", () => {
+  const home = readFileSync(resolve(process.cwd(), "src/app/page.tsx"), "utf8");
+  const navigation = readFileSync(resolve(process.cwd(), "src/components/Nav.tsx"), "utf8");
+
+  it("uses the approved hero hierarchy and destinations", () => {
+    expect(home).toContain("Welcome to Care Haus");
+    expect(home).toContain("Care for every phase, stage, and change");
+    expect(home).toContain('href="/care" className="btn">Explore services');
+    expect(home).toContain('href="/how-it-works"');
+    expect(home).toContain('href="/start"');
+    expect(home).not.toMatch(/Care for what|Get treated|No insurance needed|Free discreet shipping/);
+  });
+
+  it("retains login and routes Book Now through service selection", () => {
+    expect(navigation).toContain('href="/login"');
+    expect(navigation).toContain('href="/care" className="btn btn-sm">Book Now');
+  });
+
+  it("does not use physician-only generic public positioning", () => {
+    expect(home).not.toMatch(/real doctors|physician-led|doctor-led/i);
+    expect(home).toContain("licensed clinicians");
+  });
+});

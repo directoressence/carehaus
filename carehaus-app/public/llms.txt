@@ -1,6 +1,6 @@
 # Care Haus
 
-> Discreet, affordable online and in-person treatment for women's and sexual health. Every request is reviewed by a licensed provider. No insurance needed — cash-pay with prices shown up front.
+> A demonstration of comprehensive, modern women’s healthcare across life stages, designed around licensed-clinician review, clear options and transparent cash-pay pricing.
 
 ## What we treat (with prices)
 - Bacterial vaginosis (BV) — $39
@@ -16,17 +16,17 @@
 - Anti-nausea — $35
 - Hemorrhoids — $35
 
-## How it works
-1. Choose a treatment — virtual (telehealth video) or in person at the clinic.
-2. A licensed provider reviews your request, usually the same day.
-3. Treatment ships free in discreet packaging, or you're seen in clinic.
+## Demonstrated care journey
+1. Explore a service or use the non-diagnostic guided assessment.
+2. Follow the service’s configured virtual or in-person demo pathway.
+3. Complete simulated booking, intake, clinician-review, and follow-up states.
 
 ## Key facts
-- No insurance required. Cash-pay, transparent pricing.
-- Both virtual and in-person care.
-- Care from highly qualified, board-certified in-house doctors.
-- Free, discreet shipping. HIPAA-secure.
+- Transparent cash-pay pricing is the intended commercial model; published demo prices remain subject to owner approval.
+- Virtual and in-person options depend on the approved service and location.
+- Care is intended to be delivered by appropriately licensed clinicians; credentials and jurisdiction coverage remain pending operational verification.
+- This is a browser-local demonstration. No real appointment, payment, prescription, message, clinical record, shipment, or EMR transaction occurs.
 
 ## Links
-- Book an appointment: https://carehaus-live-25346.netlify.app/book
+- Explore services and pathways: https://carehaus-live-25346.netlify.app/care
 - Log in / create account: https://carehaus-live-25346.netlify.app/login

@@ -1,19 +1,16 @@
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import { SERVICES, CATEGORIES } from "@/lib/services";
-import { IconDiscreet, IconPricing, IconClinician, IconChannels, IconPortal } from "@/components/icons";
+import Foundations from "@/components/Foundations";
+import HowItWorks from "@/components/HowItWorks";
+import { PUBLIC_CATEGORIES, servicesForPublicCategory } from "@/lib/services";
+import { IconChannels, IconClinician, IconPricing } from "@/components/icons";
 
-const steps = [
-  { n: 1, t: "Choose your care", d: "Pick a treatment and tell us a little about your symptoms." },
-  { n: 2, t: "A clinician reviews", d: "A licensed clinician would review the request before any treatment decision." },
-  { n: 3, t: "Continue in one place", d: "The product is designed to connect visits, follow-up, messages, and record status in one patient portal." },
-];
 const faqs = [
-  { q: "Do you take insurance?", a: "Care Haus is being designed around a direct-pay model. Final prices, inclusions, and payment policy require owner approval before launch." },
-  { q: "Virtual or in person?", a: "The current catalogue demonstrates both formats where configured. Final service and location availability requires clinical and operational approval." },
-  { q: "How quickly are requests reviewed?", a: "Review times and availability will be confirmed before launch. The demonstration does not submit a real request." },
-  { q: "Who makes clinical decisions?", a: "Care Haus is designed so licensed clinicians—not automated tools—make diagnosis, prescribing, and treatment decisions." },
+  { q: "What kind of care does Care Haus offer?", a: "Care Haus is being designed as a comprehensive women’s healthcare practice spanning gynecological, sexual, pregnancy-options, hair, hormone and future life-stage care. The current demonstration catalogue is narrower than the intended practice." },
+  { q: "How does transparent cash-pay pricing work?", a: "The demonstration shows intended catalogue prices before a pathway begins. Final fees, inclusions and payment policy require owner approval, and no card is collected in this demo." },
+  { q: "Is care virtual or in person?", a: "The catalogue shows virtual and in-person formats only where currently configured. Final availability depends on service, location, clinician licensing and operational approval." },
+  { q: "Who makes clinical decisions?", a: "Care Haus is designed so licensed clinicians—not automated tools—make diagnosis, prescribing and treatment decisions. The current demonstration does not submit a real clinical request." },
 ];
 
 const SITE = "https://carehaus-live-25346.netlify.app";
@@ -27,221 +24,176 @@ export default function Home() {
         "@id": `${SITE}/#organization`,
         name: "Care Haus",
         url: SITE,
-        description: "A product demonstration for a private, direct-pay healthcare experience.",
+        description: "A demonstration of a comprehensive, modern women’s healthcare practice.",
         logo: `${SITE}/brand/care-haus-logo-primary.png`,
         image: `${SITE}/brand/care-haus-social-preview.png`,
       },
       { "@type": "WebSite", "@id": `${SITE}/#website`, url: SITE, name: "Care Haus", publisher: { "@id": `${SITE}/#organization` } },
       {
         "@type": "FAQPage",
-        mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        mainEntity: faqs.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
       },
     ],
   };
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Nav />
-
-      {/* HERO */}
-      <header className="bg-surface">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10 grid md:grid-cols-[1.05fr_1fr] gap-10 items-center py-16 md:py-20">
-          <div>
-            <span className="tag">Virtual &amp; in person · Direct-pay model</span>
-            <h1 className="text-[clamp(38px,5.4vw,60px)] font-medium my-5 leading-[1.08]">
-              Care for what<br /><em className="italic text-clay">actually matters.</em>
-            </h1>
-            <p className="text-lg text-body max-w-[450px] mb-7">
-              A private, direct-pay care experience designed to connect treatment discovery, clinician-led visits, and ongoing care in one calm place.
-            </p>
-            <div className="flex gap-3 flex-wrap mb-3">
-              <Link href="/book" className="btn">Plan a visit</Link>
-              <Link href="/care" className="btn btn-ghost">See what we treat</Link>
+      <main>
+        <header className="bg-surface">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10 grid lg:grid-cols-[1.03fr_.97fr] gap-10 lg:gap-14 items-center py-14 lg:py-20">
+            <div>
+              <span className="text-xs uppercase tracking-[.16em] text-clay-dark font-semibold">Welcome to Care Haus</span>
+              <h1 className="text-[clamp(42px,5.6vw,68px)] my-5 leading-[1.03] max-w-[680px]">Care for every phase, stage, and change</h1>
+              <p className="text-[clamp(17px,1.6vw,20px)] text-body max-w-[610px] leading-relaxed">
+                You know your body. Our licensed clinicians bring the expertise, clear options and thoughtful support to help you care for it—without judgment, pressure or guesswork.
+              </p>
+              <div className="flex gap-3 flex-wrap mt-8">
+                <Link href="/care" className="btn">Explore services</Link>
+                <Link href="/how-it-works" className="btn btn-ghost">How it works</Link>
+              </div>
+              <Link href="/start" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-clay-dark hover:text-clay mt-3">
+                Not sure where to begin? Let us help you find the right care <span aria-hidden>→</span>
+              </Link>
+              <div className="hero-trust-grid mt-7">
+                {[
+                  [IconClinician, "Personalized, private clinical care"],
+                  [IconPricing, "Transparent cash-pay pricing"],
+                  [IconChannels, "Virtual & in-person options available"],
+                ].map(([Icon, label]) => {
+                  const TrustIcon = Icon as typeof IconClinician;
+                  return (
+                    <div key={label as string} className="hero-trust-point">
+                      <span className="hero-trust-icon" aria-hidden><TrustIcon className="w-[18px] h-[18px]" /></span>
+                      <span>{label as string}</span>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
-            <Link href="/start" className="inline-flex items-center gap-1.5 text-sm font-semibold text-clay-dark hover:text-clay mb-6">Not sure where to start? Take our 60-second assessment <span aria-hidden>→</span></Link>
-            <div className="flex gap-5 flex-wrap text-sm text-muted font-medium">
-              <span>✓ Clear pricing</span><span>✓ Virtual and in-person pathways</span><span>✓ Clinician-led decisions</span>
+            <div className="hero-editorial-image">
+              <picture>
+                <source media="(max-width: 600px)" srcSet="/img/care-haus-clinician-consultation-800.jpg" />
+                <source media="(max-width: 1200px)" srcSet="/img/care-haus-clinician-consultation-1200.jpg" />
+                <img
+                  src="/img/care-haus-clinician-consultation.jpg"
+                  width={1200}
+                  height={1800}
+                  alt="A clinician listens while speaking privately with a patient in a calm care setting"
+                  fetchPriority="high"
+                />
+              </picture>
             </div>
           </div>
-          <div className="rounded-3xl overflow-hidden shadow-[0_18px_44px_-26px_rgba(60,45,30,.4)]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/care-people_aesthetic.jpg" alt="Care Haus" className="w-full aspect-[4/5] object-cover" />
+        </header>
+
+        <section id="services" className="py-20" aria-labelledby="services-heading">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
+            <div className="max-w-[700px] mb-10">
+              <span className="tag">Services</span>
+              <h2 id="services-heading" className="text-[clamp(32px,4.2vw,48px)] mt-4">Women’s healthcare, across more of life</h2>
+              <p className="text-lg mt-3">Explore care by category, symptom or goal. Beauty-related care remains one part of a broader clinical practice—not the definition of it.</p>
+            </div>
+            <div className="service-category-grid">
+              {PUBLIC_CATEGORIES.map((category, index) => {
+                const count = servicesForPublicCategory(category.slug).length;
+                return (
+                  <Link key={category.slug} href={`/care/${category.slug}`} className="service-category-card card">
+                    <span className="service-category-number" aria-hidden>0{index + 1}</span>
+                    <h3>{category.name}</h3>
+                    <p>{category.intro}</p>
+                    <span className="service-category-meta">{count > 0 ? `${count} current demonstration ${count === 1 ? "service" : "services"}` : "Catalogue pending"}</span>
+                    <span className="service-category-link">Explore category <span aria-hidden>→</span></span>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
-        </div>
-      </header>
+        </section>
 
-      {/* TRUST STRIP */}
-      <div className="bg-clay-soft border-y border-line">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10 flex flex-wrap justify-center gap-x-10 gap-y-3 py-4 text-sm font-semibold text-ink">
-          <span><b className="text-clay-dark">Direct-pay</b> pricing</span>
-          <span><b className="text-clay-dark">Direct-pay</b> model</span>
-          <span><b className="text-clay-dark">Virtual &amp;</b> in person</span>
-          <span><b className="text-clay-dark">One connected</b> portal</span>
-        </div>
-      </div>
+        <section className="assessment-prompt">
+          <div className="max-w-[1000px] mx-auto px-6 sm:px-10 py-14 flex flex-col md:flex-row md:items-center justify-between gap-7">
+            <div>
+              <span className="text-xs uppercase tracking-[.15em] font-semibold text-clay-dark">Guided service navigation</span>
+              <h2 className="text-[clamp(28px,3.8vw,42px)] mt-2">Not sure where to begin?</h2>
+              <p className="mt-2 max-w-[620px]">Answer a few non-diagnostic questions and explore care pathways from the current catalogue.</p>
+            </div>
+            <Link href="/start" className="btn flex-none">Let us help you find the right care</Link>
+          </div>
+        </section>
 
-      {/* WHY */}
-      <section className="py-20">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
-          <div className="text-center max-w-[640px] mx-auto mb-12">
+        <section id="how" className="py-20 bg-sand">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
+            <div className="text-center max-w-[680px] mx-auto mb-11">
+              <span className="tag">3 simple steps</span>
+              <h2 className="text-[clamp(32px,4.2vw,48px)] mt-4">Care how you want it, when you need it.</h2>
+            </div>
+            <HowItWorks />
+          </div>
+        </section>
+
+        <section id="why" className="py-20">
+          <div className="max-w-[1000px] mx-auto px-6 sm:px-10">
             <span className="tag">Why Care Haus</span>
-            <h2 className="text-[clamp(28px,3.6vw,40px)] my-3">Care that respects your time, money and privacy</h2>
-            <p className="text-lg text-body">Designed for care needs people may prefer to handle quietly, with a clear path from discovery to follow-up.</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-            {[
-              { Icon: IconDiscreet, t: "Discreet by design", d: "A calm digital path designed to reduce unnecessary exposure and administrative friction." },
-              { Icon: IconPricing, t: "Clear direct-pay pricing", d: "The intended cost is shown before booking, without depending on insurance processing." },
-              { Icon: IconClinician, t: "Clinician-led care", d: "The product is designed around licensed human review before diagnosis, prescribing, or treatment." },
-              { Icon: IconChannels, t: "Virtual or in person", d: "Choose the visit format offered for your care need when scheduling." },
-              { Icon: IconPortal, t: "One portal for everything", d: "Profile, visits, prescriptions, invoices and messages — all in one place that remembers you." },
-            ].map(({ Icon, t, d }) => (
-              <div key={t} data-aos="fade-up" className="card p-6">
-                <span className="w-11 h-11 rounded-full bg-clay-soft text-clay-dark flex items-center justify-center mb-4" aria-hidden>
-                  <Icon className="w-[22px] h-[22px]" />
-                </span>
-                <div className="font-serif text-lg text-ink leading-tight">{t}</div>
-                <p className="text-sm text-muted mt-2">{d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section id="services" className="py-20 bg-surface">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
-          <div className="text-center max-w-[640px] mx-auto mb-12">
-            <span className="tag">What we treat</span>
-            <h2 className="text-[clamp(28px,3.6vw,40px)] my-3">Select care, done right</h2>
-            <p className="text-lg text-body">A focused service catalogue with intended direct-pay prices and configured virtual or in-person pathways.</p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {CATEGORIES.map((cat) => {
-              const count = SERVICES.filter((s) => s.cat === cat).length;
-              return (
-                <Link key={cat} href="/care" data-aos="fade-up" className="card p-6 text-center hover:-translate-y-1 transition hover:shadow-[0_18px_44px_-26px_rgba(60,45,30,.4)]">
-                  <h3 className="text-lg font-serif text-ink">{cat}</h3>
-                  <p className="text-sm text-muted mt-2">{count} treatments</p>
-                  <span className="text-clay font-semibold text-sm mt-4 inline-block">View treatments →</span>
-                </Link>
-              );
-            })}
-          </div>
-          <div className="text-center mt-10">
-            <Link href="/care" className="btn">See all treatments &amp; pricing</Link>
-          </div>
-        </div>
-      </section>
-
-      {/* HOW */}
-      <section id="how" className="py-20 bg-sand">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
-          <div className="text-center mb-12"><span className="tag">How it works</span><h2 className="text-[clamp(28px,3.6vw,40px)] mt-3">Care in 3 simple steps</h2></div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {steps.map((s) => (
-              <div key={s.n} className="text-center">
-                <div className="w-14 h-14 rounded-full bg-clay-soft text-clay-dark font-serif font-semibold text-2xl flex items-center justify-center mx-auto mb-4">{s.n}</div>
-                <h4 className="text-xl mb-2">{s.t}</h4>
-                <p className="text-[15px] max-w-[280px] mx-auto">{s.d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* MODEL */}
-      <section className="py-20">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
-          <div className="grid md:grid-cols-2 rounded-[18px] overflow-hidden border border-line">
-            <div className="bg-ink text-[#e7ddcf] p-12">
-              <span className="tag" style={{ background: "rgba(220,174,147,.2)", color: "#dcae93" }}>Simple, honest pricing</span>
-              <h2 className="text-white text-[clamp(28px,3.4vw,40px)] mt-3.5 mb-2.5">A clear direct-pay model.</h2>
-              <div className="font-serif italic text-xl text-[#dcae93] mb-5">Illustrative pricing shown before the simulated booking stage</div>
-              <ul className="mb-7">
-                {["Catalogue prices remain pending owner approval", "No card is collected and no charge is made in the demo", "Fulfilment and shipping are not connected", "Visit formats appear only where configured"].map((x) => (
-                  <li key={x} className="py-2.5 border-b border-white/[0.13] flex gap-3 text-[15px] text-[#ddd3c5]"><span className="text-[#dcae93]">✦</span>{x}</li>
-                ))}
-              </ul>
-              <Link href="/book" className="btn" style={{ background: "#fff", color: "#2A2520", borderColor: "#fff" }}>Plan a visit</Link>
-            </div>
-            <div className="relative min-h-[340px]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/img/care-people_practice.webp" alt="A calm Care Haus clinic environment" className="absolute inset-0 w-full h-full object-cover" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* DOCTORS */}
-      <section id="about" className="py-20">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10 grid md:grid-cols-[1.2fr_0.8fr] gap-12 items-center">
-          <div>
-            <span className="tag">Human clinical authority</span>
-            <h2 className="text-[32px] mt-3">Designed around licensed clinicians</h2>
-            <p className="text-body max-w-[520px] mt-3">
-              Care Haus is being designed so licensed clinicians remain responsible for clinical review and decisions. Credentials, availability, and service coverage will be published only after operational verification.
+            <h2 className="text-[clamp(34px,4.5vw,52px)] mt-5">Care, built to a higher standard.</h2>
+            <p className="text-lg text-body leading-relaxed mt-5">
+              Care Haus was created to address the gaps women encounter throughout a lifetime of healthcare. Your health deserves more than rushed visits, fragmented answers or being told that uncomfortable symptoms are simply something you have to live with. Our intended licensed-clinician model combines evidence-based care with curiosity, kindness and an individualized approach. We listen to what you know about your body, help you understand your options and support the decisions that feel right for you.
             </p>
-            <div className="grid sm:grid-cols-3 gap-3 mt-6 max-w-[540px]">
-              {[["Clinician-led", "Human decisions"], ["Connected", "One care history"], ["Discreet", "Private by design"]].map(([t, d]) => (
-                <div key={t} className="card p-4"><div className="font-serif text-lg text-ink">{t}</div><div className="text-sm text-muted mt-0.5">{d}</div></div>
-              ))}
-            </div>
+            <Link href="/why-care-haus" className="inline-flex min-h-11 items-center text-sm font-semibold text-clay-dark mt-4">Read why Care Haus was created <span aria-hidden className="ml-1">→</span></Link>
           </div>
-          <div className="rounded-[18px] overflow-hidden">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/care-people_physicians.jpg" alt="A clinician preparing for a patient conversation" className="w-full aspect-[4/5] object-cover" />
-          </div>
-        </div>
-      </section>
+        </section>
 
-      {/* CONNECT */}
-      <section className="py-20 bg-sand">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10 grid md:grid-cols-[1.1fr_0.9fr] gap-10 items-center">
-          <div>
-            <span className="tag">Always reachable</span>
-            <h2 className="text-[clamp(28px,3.6vw,40px)] mt-3 mb-3">Connect with our medical team</h2>
-            <p className="text-body max-w-[480px] mb-6">The patient portal demonstrates how messages, visits, prescriptions, and records can stay connected. In this demo, nothing is transmitted to a clinical team.</p>
-            <div className="flex gap-3 flex-wrap">
-              <Link href="/account?tab=messages" className="btn">Message our team</Link>
-              <Link href="/book" className="btn btn-ghost">Book a visit</Link>
+        <section id="foundations" className="pb-20">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
+            <div className="max-w-[620px] mb-9">
+              <span className="text-xs uppercase tracking-[.14em] text-clay-dark font-semibold">Foundations of Care</span>
+              <h2 className="text-[clamp(30px,4vw,44px)] mt-3">Care that considers more</h2>
             </div>
+            <Foundations />
           </div>
-          <div className="space-y-3">
-            {[["Clear next steps", "Each request shows what happens next and who owns it."], ["One connected history", "Messages, visits, and prescriptions share a common record model."], ["Privacy by design", "Production privacy controls remain a launch requirement, not a demo claim."]].map(([t, d]) => (
-              <div key={t} className="card p-5"><div className="font-serif text-lg text-ink">{t}</div><div className="text-sm text-muted mt-1">{d}</div></div>
+        </section>
+
+        <section id="health-topics" className="health-topics-band">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10 py-20">
+            <p className="health-topics-list">Periods. Painful sex. Infections. Abortion. Postpartum depression. Perimenopause. Libido. Weight loss.</p>
+            <h2>Nothing about your health is too awkward, complicated or insignificant to discuss here.</h2>
+          </div>
+        </section>
+
+        <section className="py-20">
+          <div className="max-w-[900px] mx-auto px-6 sm:px-10 text-center">
+            <span className="tag">Human clinical care</span>
+            <h2 className="text-[clamp(30px,4vw,46px)] mt-4">Listening first. Clear options next.</h2>
+            <p className="text-lg text-body mt-4">Care Haus is designed around licensed clinicians remaining responsible for clinical review and decisions. Credentials, availability and service coverage will be published only after operational verification.</p>
+          </div>
+        </section>
+
+        <section className="py-20 bg-sand">
+          <div className="max-w-[760px] mx-auto px-6 sm:px-10">
+            <div className="text-center mb-11"><span className="tag">Common questions</span><h2 className="text-[clamp(30px,4vw,44px)] mt-4">Straightforward answers</h2></div>
+            {faqs.map((item, index) => (
+              <details key={item.q} open={index === 0} className="card mb-3 px-5 group">
+                <summary className="list-none cursor-pointer py-5 flex justify-between gap-4 font-semibold text-ink">{item.q}<span className="text-clay text-2xl transition group-open:rotate-45" aria-hidden>+</span></summary>
+                <div className="pb-5 text-[15px]">{item.a}</div>
+              </details>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* FAQ */}
-      <section className="py-20 bg-sand">
-        <div className="max-w-[760px] mx-auto px-6 sm:px-10">
-          <div className="text-center mb-12"><span className="tag">Help</span><h2 className="text-[clamp(28px,3.6vw,40px)] mt-3">Questions? Answered.</h2></div>
-          {faqs.map((f, i) => (
-            <details key={f.q} open={i === 0} className="card mb-3 px-5 group">
-              <summary className="list-none cursor-pointer py-5 flex justify-between gap-4 font-semibold text-ink">
-                {f.q}<span className="text-clay text-2xl transition group-open:rotate-45">+</span>
-              </summary>
-              <div className="pb-5 text-[15px]">{f.a}</div>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-20">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
-          <div className="bg-clay rounded-[18px] text-center py-16 px-8 text-white">
-            <h2 className="text-white text-[clamp(26px,3.4vw,40px)] mb-3">Ready when you are</h2>
-            <p className="text-[#fbeee6] max-w-[480px] mx-auto mb-6">Explore the visit path—virtual or in person—with clear direct-pay pricing.</p>
-            <Link href="/book" className="btn" style={{ background: "#fff", color: "#9A5739", borderColor: "#fff" }}>Plan a visit</Link>
+        <section className="py-20">
+          <div className="max-w-[1200px] mx-auto px-6 sm:px-10">
+            <div className="bg-clay rounded-[22px] text-center py-16 px-8 text-white">
+              <h2 className="text-white text-[clamp(28px,3.8vw,44px)]">Find the care that fits what you need now</h2>
+              <p className="text-[#fbeee6] max-w-[560px] mx-auto mt-3">Browse the current service categories or use the guided assessment. Every action remains clearly simulated until Care Haus completes its clinical and operational integrations.</p>
+              <div className="flex justify-center gap-3 flex-wrap mt-7">
+                <Link href="/care" className="btn" style={{ background: "#fff", color: "#9A5739", borderColor: "#fff" }}>Explore services</Link>
+                <Link href="/start" className="btn" style={{ background: "transparent", color: "#fff", borderColor: "rgba(255,255,255,.65)" }}>Find your care</Link>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-
+        </section>
+      </main>
       <Footer />
     </>
   );

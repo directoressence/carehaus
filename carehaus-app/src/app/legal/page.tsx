@@ -69,8 +69,8 @@ export default function LegalPage() {
         <section id="terms" className="scroll-mt-24 border-t border-line pt-10">
           <h2 className="text-2xl mb-3">Terms of Service</h2>
           <div className="space-y-4 text-[15px] text-body">
-            <p>Care Haus provides cash-pay telehealth and in-person care for select conditions. Services are available only where our clinicians are licensed. Prices are shown before you book; you authorize payment only when a visit is confirmed.</p>
-            <p>Care Haus does not accept insurance. You are responsible for the fees displayed at booking. Cancellations and rescheduling are handled through your patient portal.</p>
+            <p>Care Haus is being designed for transparent cash-pay telehealth and in-person care for select concerns. Services would be available only where clinicians are appropriately licensed. Final prices, inclusions and payment timing require owner and counsel approval.</p>
+            <p>This demonstration does not collect payment or establish a final insurance, cancellation or rescheduling policy. Approved policies must be presented before production booking.</p>
             <p className="text-sm text-muted">Questions: <a href="mailto:hello@carehaus.co" className="text-clay font-semibold">hello@carehaus.co</a>.</p>
           </div>
         </section>

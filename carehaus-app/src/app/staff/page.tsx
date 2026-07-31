@@ -167,7 +167,7 @@ export default function StaffPage() {
     e.preventDefault();
     if (!chartFor || !rxForm.medication.trim() || !role || !ROLES[role].canPrescribe) return;
     db.prescribe({ userId: chartFor.userId, apptId: chartFor.id, patient: chartFor.name, email: chartFor.email, medication: rxForm.medication, instructions: rxForm.instructions, provider: chartFor.provider });
-    fhir.completeStep(chartFor.id, "clinician"); // doctor review done
+    fhir.completeStep(chartFor.id, "clinician"); // clinician review done
     fhir.createTask({ role: "pharmacy", description: `Dispense ${rxForm.medication} — ${chartFor.name}`, patient: { reference: `Patient/${fhir.patientByEmail(chartFor.email)?.id || "new"}`, display: chartFor.name }, apptId: chartFor.id }); // → routes to Pharmacy queue
     setRxForm({ medication: "", instructions: "" }); refresh(); setChartFor({ ...chartFor });
   };
@@ -223,7 +223,7 @@ export default function StaffPage() {
           <Logo priority className="h-9 mb-2" />
           <h1 className="text-xl mb-1 mt-2">Staff sign-in</h1>
           <p className="text-sm text-muted mb-5">Sign in with your Care Haus account. Your role determines what you can see and do.</p>
-          <div className="field"><label>Work email</label><input type="email" value={creds.email} onChange={(e) => { setCreds({ ...creds, email: e.target.value }); setLoginErr(false); }} placeholder="you@carehaus.co" autoFocus /></div>
+          <div className="field"><label htmlFor="staff-email">Work email</label><input id="staff-email" name="email" autoComplete="username" type="email" value={creds.email} onChange={(e) => { setCreds({ ...creds, email: e.target.value }); setLoginErr(false); }} placeholder="you@carehaus.co" autoFocus /></div>
           <div className="field mt-3"><label>Password</label><input name="password" autoComplete="current-password" type="password" value={creds.password} onChange={(e) => { setCreds({ ...creds, password: e.target.value }); setLoginErr(false); }} placeholder="••••••••" /></div>
           {loginErr && <div className="text-[#9A4631] text-sm mt-2">Email or password not recognised.</div>}
           <button className="btn w-full mt-4">Sign in</button>
@@ -624,7 +624,7 @@ export default function StaffPage() {
                     );
                   })}</tbody>
                 </table></div>
-                <p className="text-xs text-muted px-5 py-3 border-t border-line">Contractor payouts compute from completed encounters (signed notes) × rate; in production this feeds frappe/HRMS payroll. Wait-time bottlenecks (check-in → doctor review) read Encounter &amp; Task timestamps from the same audit stream.</p>
+              <p className="text-xs text-muted px-5 py-3 border-t border-line">Contractor payouts compute from completed encounters (signed notes) × rate; in production this feeds frappe/HRMS payroll. Wait-time bottlenecks (check-in → clinician review) read Encounter &amp; Task timestamps from the same audit stream.</p>
               </div>
             </div>
           );
@@ -710,7 +710,7 @@ export default function StaffPage() {
                   </tr>
                 ))}</tbody>
               </table></div>
-              <p className="text-xs text-muted px-5 py-3 border-t border-line">⚠ Golden rule: no one — not even a doctor or admin — can hard-delete a signed clinical note. Mistakes are <b>amended</b> or marked <b>entered-in-error</b>, which is why the FHIR engine is append-only and versioned.</p>
+              <p className="text-xs text-muted px-5 py-3 border-t border-line">⚠ Golden rule: no one — including clinicians and administrators — can hard-delete a signed clinical note. Mistakes are <b>amended</b> or marked <b>entered-in-error</b>, which is why the FHIR engine is append-only and versioned.</p>
             </div>
           </div>
         )}

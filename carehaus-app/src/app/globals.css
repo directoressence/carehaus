@@ -87,6 +87,30 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus
 .brand-logo-on-dark { background:var(--color-cream); border:1px solid color-mix(in srgb,var(--color-cream) 82%,transparent); border-radius:8px; padding:.28rem .5rem; }
 .brand-logo-fallback { color:var(--color-ink); font:500 .85rem/1 var(--font-sans); white-space:nowrap; }
 
+.hero-editorial-image { position:relative; overflow:hidden; border-radius:24px; background:var(--color-sand); box-shadow:0 24px 60px -34px rgba(42,37,32,.55); }
+.hero-editorial-image img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:58% center; }
+.hero-trust-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+.hero-trust-point { display:flex; align-items:center; gap:.6rem; color:var(--color-body); font-size:.78rem; font-weight:600; line-height:1.35; }
+.hero-trust-icon { width:2rem; height:2rem; flex:none; display:grid; place-items:center; border:1px solid var(--color-line); border-radius:50%; color:var(--color-clay-dark); background:var(--color-cream); }
+.service-category-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:1rem; }
+.service-category-card { grid-column:span 2; min-height:280px; padding:1.5rem; display:flex; flex-direction:column; transition:transform .18s,box-shadow .18s,border-color .18s; }
+.service-category-card:nth-child(4) { grid-column:2/span 2; }
+.service-category-card:hover { transform:translateY(-3px); border-color:color-mix(in srgb,var(--color-clay) 42%,var(--color-line)); box-shadow:0 20px 45px -32px rgba(42,37,32,.55); }
+.service-category-number { color:var(--color-clay-dark); font-size:.72rem; font-weight:700; letter-spacing:.15em; }
+.service-category-card h3 { margin-top:2rem; font-size:1.35rem; }
+.service-category-card p { margin-top:.65rem; font-size:.9rem; color:var(--color-muted); }
+.service-category-meta { margin-top:auto; padding-top:1.5rem; font-size:.72rem; color:var(--color-muted); }
+.service-category-link { margin-top:.5rem; color:var(--color-clay-dark); font-size:.85rem; font-weight:700; }
+.assessment-prompt { background:var(--color-olive-soft); border-block:1px solid color-mix(in srgb,var(--color-olive) 28%,transparent); }
+.foundation-card { overflow:hidden; }
+.foundation-card summary::-webkit-details-marker { display:none; }
+.foundation-card[open] { border-color:color-mix(in srgb,var(--color-clay) 45%,var(--color-line)); }
+.foundation-toggle { width:2.25rem; height:2.25rem; flex:none; display:grid; place-items:center; border:1px solid var(--color-line); border-radius:50%; color:var(--color-clay-dark); font-size:1.35rem; transition:transform .18s,background-color .18s; }
+.foundation-card[open] .foundation-toggle { transform:rotate(45deg); background:var(--color-clay-soft); }
+.health-topics-band { background:var(--color-ink); color:#e9e0d4; }
+.health-topics-band h2 { max-width:1000px; margin-top:2rem; color:#fff; font-size:clamp(30px,4.8vw,58px); line-height:1.1; }
+.health-topics-list { max-width:1050px; color:#dcae93; font:500 clamp(20px,3vw,34px)/1.35 var(--font-serif); }
+
 .scroll-tabs { display:flex; width:100%; overflow-x:auto; overscroll-behavior-inline:contain; scrollbar-width:thin; }
 .scroll-tabs > * { flex:none; }
 .data-scroll { max-width:100%; overflow-x:auto; overscroll-behavior-inline:contain; }
@@ -94,6 +118,19 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus
 @media (max-width: 520px) {
   .page-container { width:min(100% - 1.25rem, 1200px); }
   .btn, .button { padding-inline:1rem; }
+  .hero-editorial-image img { aspect-ratio:4/3; object-position:60% center; }
+  .hero-trust-grid { grid-template-columns:1fr; }
+}
+
+@media (max-width: 900px) {
+  .service-category-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .service-category-card,.service-category-card:nth-child(4) { grid-column:auto; }
+}
+
+@media (max-width: 620px) {
+  .service-category-grid { grid-template-columns:1fr; }
+  .service-category-card { min-height:0; }
+  .service-category-card h3 { margin-top:1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

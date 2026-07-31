@@ -33,7 +33,7 @@ export function triage(input: string): TriageResult {
       level: "soon",
       escalate: true,
       reply:
-        "Thanks for sharing that. This is something a clinician should review rather than me — symptoms like these are usually best handled with a same-day visit or a quick message to your care team so they can look closer and treat appropriately.",
+        "Thanks for sharing that. This is something a clinician should review rather than me — please request a prompt visit or message your care team so they can look closer and advise you appropriately.",
     };
   }
   return {

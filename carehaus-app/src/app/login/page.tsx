@@ -59,7 +59,7 @@ function LoginContent() {
             {mode === "signup" && (
               <div className="field"><label>Full name</label><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Jane Doe" /></div>
             )}
-            <div className="field"><label>Email</label><input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="you@email.com" /></div>
+            <div className="field"><label htmlFor="patient-email">Email</label><input id="patient-email" name="email" autoComplete="email" type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="you@email.com" /></div>
             <div className="field"><label>Password</label><input name="password" autoComplete={mode === "login" ? "current-password" : "new-password"} type="password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="••••••••" /></div>
             <button className="btn w-full" type="submit">{mode === "login" ? "Log in" : "Create account"}</button>
           </form>
