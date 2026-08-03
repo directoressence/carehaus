@@ -12,9 +12,10 @@ staff operating system, and one shared medical-data-shaped workflow engine.
 
 ## Current status and safety
 
-The release candidate is on
-`feat/care-haus-foundation-strengthening` at
-`bd422a98f09e2336e7b1792d77c53b842872ea3a`.
+The engineering handover branch is
+`feat/care-haus-foundation-strengthening`. The source-control audit began at
+`3bf05eaba6ada6ff4130778e9d98562868f099b4`; use `git rev-parse HEAD` for the
+latest reviewed handover commit.
 
 This is not live clinical software. Identity, authorization, medical records,
 messages, payments, prescribing, referrals, appointment availability, AI,
@@ -43,6 +44,10 @@ npm test
 netlify build
 ```
 
+The deterministic test suite currently contains 17 tests. `npm run build`
+produces the static site in `carehaus-app/out/`; that generated directory is
+ignored and must not be committed.
+
 ## Handoff and deployment
 
 Start with
@@ -50,13 +55,19 @@ Start with
 It explains the architecture, production boundaries, setup, integrations,
 quality state, and staged engineering roadmap.
 
+The concise source-control and deployment handover is
+[`docs/HANDOVER.md`](carehaus-app/docs/HANDOVER.md). The Architecture Gate is
+documentation only and remains proposed pending owner, security, and Cerbo
+review.
+
 The canonical Netlify site is `carehaus-live-25346`
 (`cb4b7fee-8283-4133-8da2-af869429f936`). The inspected, non-production release
 candidate is
 `https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app`.
-Production remains unchanged and no custom domain is attached. Git-linked
-deployment still needs to be formalized; do not use the root prototype or
-promote a deploy without owner approval.
+Production remains unchanged and no custom domain is attached. Netlify is not
+Git-connected: the reviewed preview was created by the CLI and exposes no Git
+commit reference. Git-linked deployment still needs to be formalized; do not
+use the root prototype or promote a deploy without owner approval.
 
 Additional starting points:
 

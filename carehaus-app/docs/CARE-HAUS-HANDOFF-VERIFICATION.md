@@ -108,3 +108,39 @@ reproducible, documented, and locally green. It remains prohibited for real
 patient data or production healthcare operation. The next engineering action is
 the staging/identity/server-boundary/Cerbo-sandbox milestone described in
 `CARE-HAUS-ENGINEERING-HANDOFF.md`.
+
+## 2026-08-03 source-control handover audit
+
+The final source-control audit began on
+`feat/care-haus-foundation-strengthening` at
+`3bf05eaba6ada6ff4130778e9d98562868f099b4`. The local verifier used Node
+`v26.0.0` and npm `11.12.1`; Node 24 remains the supported and Netlify-pinned
+runtime.
+
+| Check | Command | Result |
+|---|---|---|
+| Deterministic install | `npm ci` | Pass; lockfile unchanged; peer-resolution warnings only |
+| TypeScript | `npm run typecheck` | Pass |
+| ESLint | `npm run lint` | Pass |
+| Tests | `npm test` | Pass; 2 files, 17 tests |
+| Production build | `npm run build` | Pass; Next 16.2.12, 27 static pages |
+| Netlify local build | `netlify build` | Pass; no remote build or deploy |
+| Internal links | read-only scan of `out/**/*.html` | Pass; 22 HTML outputs, zero missing local targets |
+| Dependency audit | `npm audit --json` | 0 critical; 4 high entries representing 3 underlying roots |
+| Secret review | tracked files and reachable history | Pass; no high-confidence key/token/private-key signature found |
+
+The dependency roots are documented in
+`CARE-HAUS-DEPENDENCY-SECURITY-REVIEW.md`. No dependency update or automatic
+audit fix was applied.
+
+Read-only comparison against the reviewed preview confirmed that the deployed
+approved logo and hero photograph are byte-identical to the clean local build,
+and the deployed homepage contains the approved hero copy. The preview HTML
+itself is not byte-identical because the clean build emitted a different hashed
+CSS chunk name. Netlify reports the preview as a manual CLI deploy with no Git
+`commit_ref` and no available source archive; perfect commit provenance remains
+unverifiable.
+
+No browser audit was rerun because application code is unchanged from the
+previously committed 27/27 browser verification. No remote Netlify deployment,
+production change, domain action, or external integration occurred.

@@ -1,6 +1,6 @@
 # Care Haus Repository State
 
-Recorded for handoff on 2026-07-30.
+Recorded for handoff on 2026-08-03.
 
 ## Canonical and historical boundaries
 
@@ -18,7 +18,8 @@ Recorded for handoff on 2026-07-30.
 
 ## Committed implementation classification
 
-The nine commits after `c6602fe` through `bd422a9` contain:
+The implementation and handoff commits after `c6602fe` through the local
+Architecture Gate at `3bf05ea` contain:
 
 - brand system and approved logo integration;
 - public-site repositioning and five service categories;
@@ -29,6 +30,8 @@ The nine commits after `c6602fe` through `bd422a9` contain:
 - tests and quality/security configuration;
 - Netlify base/build/publish/header configuration;
 - architecture, decisions, claims, safety, deployment, and audit evidence.
+- a proposed, documentation-only Architecture Gate with ADRs, threat model,
+  platform/identity comparisons, Cerbo validation pack, and staging plan.
 
 The implementation is intentionally concentrated in `carehaus-app/`. The audit
 evidence set is large and partially duplicative across local/preview phases, but
@@ -59,6 +62,12 @@ edited, staged, deleted, or classified as deployable application files:
 The owner must decide whether to archive, commit separately, or remove these.
 They are excluded from this handoff commit and require owner review before any
 cleanup.
+
+Hash and reference review found that the loose `care-people_*` and
+`care-prod_*` files duplicate assets already retained under the canonical
+application. The remaining loose images and prototype files are referenced only
+by the root prototype. None is referenced by `carehaus-app/` or included by the
+repository Netlify build configuration.
 
 ## Generated and excluded
 
