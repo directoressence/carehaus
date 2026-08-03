@@ -7,8 +7,21 @@ ARCHITECTURE.md
 dist/
 *.zip
 care-haus_onepage.html
+.netlify/
+.next/
+out/
+coverage/
 
 # ── OS / tooling ──
 .DS_Store
 node_modules/
 *.log
+.vscode/
+.idea/
+
+# ── Secrets and local environment ──
+.env
+.env.local
+.env.*.local
+*.pem
+*.key

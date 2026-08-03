@@ -1,0 +1,41 @@
+Book Now
+☰
+DEMO
+Care Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.
+Your portal
+Hi, Riley
+
+riley@demo.care
+
+Book a visit
+Log out
+Portal section
+Overview
+Appointments
+Next steps
+Prescriptions
+Invoices
+Messages
+Ask Care Haus
+Documents
+Profile
+Overview
+Appointments
+Next steps
+Prescriptions
+Invoices
+Messages
+Ask Care Haus
+Documents
+Profile
+Upcoming visits
+0
+Active prescriptions
+0
+Demo balance
+$0
+Quick actions
+Book a visit
+Check in with your team
+View prescriptions
+Connect with our team

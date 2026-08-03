@@ -1,0 +1,73 @@
+CH
+Book a visit
+☰
+Privacy & legal
+Privacy, consent & terms
+
+Last updated June 2026. Jump to: Privacy Practices · Telehealth Consent · SMS / Text · Terms
+
+Template — pending counsel review. These documents are working templates for the Care Haus demo. They must be finalized and approved by licensed healthcare counsel before the platform serves real patients.
+Notice of Privacy Practices (NPP)
+
+This notice describes how medical information about you may be used and disclosed and how you can get access to this information, as required by the HIPAA Privacy Rule (45 CFR § 164.520). Please review it carefully.
+
+How we use your Protected Health Information (PHI). We use and disclose your PHI to provide treatment, arrange payment for services, and run our health-care operations. We share information only with the clinicians and staff who need it to care for you, and with vendors bound by a Business Associate Agreement.
+
+Your rights. You have the right to access and obtain a copy of your records, request corrections, request restrictions on certain uses, receive an accounting of disclosures, and request confidential communications.
+
+Specialized protections (2024/2026 Part 2 updates). Consistent with recent federal updates protecting sensitive categories of care, Care Haus will not disclose reproductive-health-care information or substance-use-disorder (42 CFR Part 2) records without your specific written authorization or a valid court order / judicial subpoena. We will not use such information against you in any investigation or proceeding.
+
+Breach notification. We will notify you if a breach compromises the privacy or security of your PHI.
+
+To exercise any right or ask a question, contact our Privacy Officer at privacy@carehaus.co.
+
+Telehealth Informed Consent
+
+By booking a virtual visit, you acknowledge and agree to the following:
+
+“I acknowledge that telehealth treatments involve electronic communication of my personal medical records, and that security transmission vulnerabilities exist despite all enterprise encryption implementations.”
+
+Telehealth has potential benefits and risks; the same standard of care applies as for in-person treatment, but technical limitations may affect a clinician's ability to evaluate or treat you.
+I may decline or stop a telehealth visit at any time without affecting my right to future care.
+Telehealth is not a substitute for emergency care. In an emergency, call 911 or go to the nearest emergency room.
+A licensed clinician reviews every request; not all conditions are appropriate for virtual care and I may be referred to in-person treatment.
+SMS / text-message terms (TCPA)
+
+SMS notifications are optional and require separate opt-in — they are never bundled into our Terms of Service. By opting in you agree:
+
+“By checking this box, you agree to receive automated text messages and medical care updates at the phone number provided. Message and data rates may apply. Reply STOP to cancel.”
+
+You can opt out at any time by replying STOP, or reply HELP for assistance. Opting out of texts does not affect your care or your account.
+
+Terms of Service
+
+Care Haus provides cash-pay telehealth and in-person care for select conditions. Services are available only where our clinicians are licensed. Prices are shown before you book; you authorize payment only when a visit is confirmed.
+
+Care Haus does not accept insurance. You are responsible for the fees displayed at booking. Cancellations and rescheduling are handled through your patient portal.
+
+Questions: hello@carehaus.co.
+
+Warm, affordable care — online and in clinic, reviewed by real providers and delivered to your door.
+
+Treatments
+Vaginal & urinary
+Sexual health
+Hormonal & skin
+All treatments & pricing
+Company
+Find your care
+How it works
+Pricing
+My portal
+Refer a patient
+Get in touch
+hello@carehaus.co
+Mon–Fri, 9–6
+Log in
+Privacy Practices
+Terms & consent
+DEMO
+Care Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.
+© 2026 Care Haus · Private, direct-pay care
+Product demonstration · No real patient data
+Connect with our team

@@ -1,0 +1,10 @@
+Patient experience
+The patient remote now lives in one portal
+
+Appointments, prescriptions, messages, documents, billing, and visit entry now share one responsive Care Haus experience.
+
+DEMO
+Care Haus product demonstration. This experience uses simulated, browser-local data. Do not enter real patient or health information.
+Open patient portal
+Return home
+Connect with our team

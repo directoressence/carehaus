@@ -1,0 +1,25 @@
+ch
+CARE HAUS
+Staff console
+← Back to site
+Today at Care Haus
+
+Live bookings from the patient site — virtual & in-person.
+
+↻ Refresh
+Total bookings
+0
+Pending review
+0
+Confirmed
+0
+Revenue
+$0
+Top treatments
+Virtual vs in-person
+This week's schedule
+No upcoming appointments. Bookings appear here as a daily agenda.
+Booking queue
+No bookings yet. Make one on the patient site and it shows up here.
+
+Charts: Chart.js · Video: Jitsi · Carousel: Swiper · Animations: AOS · Backend-ready: Supabase + Medplum. Connect Supabase/Medplum to make data real-time across staff & devices.

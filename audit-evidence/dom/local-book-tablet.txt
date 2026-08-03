@@ -1,0 +1,126 @@
+Treatments
+Pricing
+How it works
+For physicians
+Portal
+Book a visit
+Plan a visit
+Book your visit
+
+Explore the visit flow using fictional details. No appointment will be transmitted.
+
+DEMO
+Simulated booking. No appointment is scheduled or sent to a clinic. Use fictional details only.
+1 · Choose a treatment
+
+Every request is reviewed by a licensed provider.
+
+VAGINAL & URINARY
+Bacterial vaginosis
+$39
+Yeast infection
+$39
+Urinary tract infection
+$39
+SEXUAL HEALTH
+STD / STI
+$59
+Herpes — oral & genital
+$45
+Birth control
+$15/mo
+Emergency contraception
+$45
+Medication abortion
+$249
+HORMONAL & SKIN
+PCOS
+$49/mo
+Hair loss & growth
+$25/mo
+EVERYDAY RELIEF
+Anti-nausea
+$35
+Hemorrhoids
+$35
+2 · About your visit
+
+Use fictional information to demonstrate how an intake would prepare a clinician.
+
+What would you like help with?
+Allergies
+Current medications
+3 · Pick a date & time
+
+Clay dots show days with availability.
+
+‹
+July 2026
+›
+M
+T
+W
+T
+F
+S
+S
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+4 · Your details
+
+This creates a browser-local demo account so you can explore the patient portal.
+
+Full name
+Phone
+Email
+Create a password
+I have read and agree to the Telehealth Informed Consent. I understand virtual care involves electronic transmission of my medical information and does not replace 911 emergency services. (required)
+By checking this box, I agree to receive automated text messages and care updates at the phone number provided. Message & data rates may apply. Reply STOP to cancel. (optional)
+Save demo booking
+
+See our Notice of Privacy Practices · Terms
+
+Your visit
+Treatment
+Not selected
+Visit
+—
+Provider
+First available
+Date
+—
+Time
+—
+Total
+$0
+Demo only: no appointment is sent and no payment method is collected.
+Connect with our team

@@ -1,34 +1,77 @@
 # Care Haus
 
-> A private medical practice. By appointment, by introduction, by design.
+Care Haus is a tested product demonstration and production foundation for a
+connected women’s healthcare experience: a premium public and patient-
+acquisition website, guided care navigation, a patient portal, a role-aware
+staff operating system, and one shared medical-data-shaped workflow engine.
 
-This repository contains the Care Haus brand site and (forthcoming) patient/staff platform.
+> **Canonical application:** [`carehaus-app/`](carehaus-app/)
+> Root-level HTML, CSS, JavaScript, and image explorations are preserved
+> prototypes or owner assets. They are not the application and must not be
+> deployed.
 
-## Status
+## Current status and safety
 
-- Marketing site: static HTML, deployed via Netlify on push to `main`
-- Patient portal: not yet built
-- Back-of-house: not yet built
+The engineering handover branch is
+`feat/care-haus-foundation-strengthening`. The source-control audit began at
+`3bf05eaba6ada6ff4130778e9d98562868f099b4`; use `git rev-parse HEAD` for the
+latest reviewed handover commit.
 
-## For Claude Code
+This is not live clinical software. Identity, authorization, medical records,
+messages, payments, prescribing, referrals, appointment availability, AI,
+video, and audit enforcement are simulated in the browser. **Never enter real
+patient, health, payment, or credential data.** No Cerbo, payment, SMS, email,
+laboratory, prescribing, or production authentication service is connected.
 
-The full project brief, brand system, tech stack, compliance constraints, and phased build plan are in `CLAUDE.md`. Read that first.
+## Run and verify
 
-## Local
-
-Currently a single `index.html`. Open it in any browser.
-
-After Phase 0 migration to Next.js:
+Requirements: Node 24 and npm.
 
 ```bash
-npm install
+git checkout feat/care-haus-foundation-strengthening
+cd carehaus-app
+npm ci
 npm run dev
 ```
 
-## Deploy
+Open `http://localhost:3000`. Run all deterministic quality gates with:
 
-Pushes to `main` auto-deploy to Netlify. Branches preview-deploy.
+```bash
+npm run build
+npm run typecheck
+npm run lint
+npm test
+netlify build
+```
 
-## License
+The deterministic test suite currently contains 17 tests. `npm run build`
+produces the static site in `carehaus-app/out/`; that generated directory is
+ignored and must not be committed.
 
-Proprietary. All rights reserved.
+## Handoff and deployment
+
+Start with
+[`CARE-HAUS-ENGINEERING-HANDOFF.md`](carehaus-app/docs/CARE-HAUS-ENGINEERING-HANDOFF.md).
+It explains the architecture, production boundaries, setup, integrations,
+quality state, and staged engineering roadmap.
+
+The concise source-control and deployment handover is
+[`docs/HANDOVER.md`](carehaus-app/docs/HANDOVER.md). The Architecture Gate is
+documentation only and remains proposed pending owner, security, and Cerbo
+review.
+
+The canonical Netlify site is `carehaus-live-25346`
+(`cb4b7fee-8283-4133-8da2-af869429f936`). The inspected, non-production release
+candidate is
+`https://6a6bef7f9e80fd3380080778--carehaus-live-25346.netlify.app`.
+Production remains unchanged and no custom domain is attached. Netlify is not
+Git-connected: the reviewed preview was created by the CLI and exposes no Git
+commit reference. Git-linked deployment still needs to be formalized; do not
+use the root prototype or promote a deploy without owner approval.
+
+Additional starting points:
+
+- [`CARE-HAUS-DEMO-REVIEW-GUIDE.md`](carehaus-app/docs/CARE-HAUS-DEMO-REVIEW-GUIDE.md)
+- [`CARE-HAUS-ENGINE-ARCHITECTURE.md`](carehaus-app/docs/CARE-HAUS-ENGINE-ARCHITECTURE.md)
+- [`CARE-HAUS-PRODUCTION-BOUNDARIES.md`](carehaus-app/docs/CARE-HAUS-PRODUCTION-BOUNDARIES.md)
+- [`CARE-HAUS-DEVELOPER-ACCESS-CHECKLIST.md`](carehaus-app/docs/CARE-HAUS-DEVELOPER-ACCESS-CHECKLIST.md)
